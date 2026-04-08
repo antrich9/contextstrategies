@@ -1,0 +1,6 @@
+{
+  "input": "semantic_batch_sample.jsonl",
+  "chunk_size": 5,
+  "chunk_count": 12,
+  "item_count": 60
+}
