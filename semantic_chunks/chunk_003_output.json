@@ -1,0 +1,205 @@
+[
+  {
+    "script_id": "USER15a3966099044a7792a996f534a6699a",
+    "summary": "Uses higher-timeframe imbalance and liquidity context to trade retracements or taps into fair value gap zones.",
+    "market_regime": "reversal",
+    "strategy_archetype": "liquidity_sweep_fvg_reversal",
+    "bias_logic": "Bias is built from higher-timeframe gap direction, prior day liquidity interactions, and structural swing context.",
+    "entry_trigger": "Entries are taken on a revisit, mitigation, or midpoint tap of a detected fair value gap after the sweep or directional setup forms.",
+    "confirmation_filters": [
+      "higher-timeframe FVG state",
+      "session or time-window filter",
+      "previous day or opening-range liquidity sweep"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing management appears to advance exits based on achieved R multiples or break-even progression.",
+    "position_management": "The script tracks active FVG zones, tap state, and per-trade variables for entry, stop, target, and setup reset logic.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "fair value gaps",
+      "previous day high/low",
+      "market structure",
+      "ATR"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "visible code relies on multiple state flags and can be fragile",
+      "FVG and sweep logic can over-signal in choppy conditions"
+    ],
+    "confidence": 0.63
+  },
+  {
+    "script_id": "USER929fece731e64bd28b8f9ed0fe076c24",
+    "summary": "Uses higher-timeframe imbalance and liquidity context to trade retracements or taps into fair value gap zones.",
+    "market_regime": "reversal",
+    "strategy_archetype": "liquidity_sweep_fvg_reversal",
+    "bias_logic": "Bias is built from higher-timeframe gap direction, prior day liquidity interactions, and structural swing context.",
+    "entry_trigger": "Entries are taken on a revisit, mitigation, or midpoint tap of a detected fair value gap after the sweep or directional setup forms.",
+    "confirmation_filters": [
+      "higher-timeframe FVG state",
+      "optional volume confirmation",
+      "previous day or opening-range liquidity sweep",
+      "order-block stacking"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "No meaningful trailing logic is visible.",
+    "position_management": "The script tracks active FVG zones, tap state, and per-trade variables for entry, stop, target, and setup reset logic.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "fair value gaps",
+      "previous day high/low",
+      "market structure",
+      "ATR",
+      "volume filter"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "visible code relies on multiple state flags and can be fragile",
+      "FVG and sweep logic can over-signal in choppy conditions"
+    ],
+    "confidence": 0.63
+  },
+  {
+    "script_id": "USERad8c1b0bb6594a938d6638f4d131b6ff",
+    "summary": "Uses higher-timeframe imbalance and liquidity context to trade retracements or taps into fair value gap zones.",
+    "market_regime": "reversal",
+    "strategy_archetype": "liquidity_sweep_fvg_reversal",
+    "bias_logic": "Bias is built from higher-timeframe gap direction, prior day liquidity interactions, and structural swing context.",
+    "entry_trigger": "Entries are taken on a revisit, mitigation, or midpoint tap of a detected fair value gap after the sweep or directional setup forms.",
+    "confirmation_filters": [
+      "higher-timeframe FVG state",
+      "optional volume confirmation",
+      "session or time-window filter",
+      "previous day or opening-range liquidity sweep",
+      "swing or market-structure confirmation",
+      "order-block stacking"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing management appears to advance exits based on achieved R multiples or break-even progression.",
+    "position_management": "The script tracks active FVG zones, tap state, and per-trade variables for entry, stop, target, and setup reset logic.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "fair value gaps",
+      "previous day high/low",
+      "market structure",
+      "ATR",
+      "volume filter"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "visible code relies on multiple state flags and can be fragile",
+      "FVG and sweep logic can over-signal in choppy conditions"
+    ],
+    "confidence": 0.63
+  },
+  {
+    "script_id": "USER2bb8579e2c9a400faaef198fec6c3d2a",
+    "summary": "Uses higher-timeframe imbalance and liquidity context to trade retracements or taps into fair value gap zones.",
+    "market_regime": "reversal",
+    "strategy_archetype": "liquidity_sweep_fvg_reversal",
+    "bias_logic": "Bias is built from higher-timeframe gap direction, prior day liquidity interactions, and structural swing context.",
+    "entry_trigger": "Entries are taken on a revisit, mitigation, or midpoint tap of a detected fair value gap after the sweep or directional setup forms.",
+    "confirmation_filters": [
+      "higher-timeframe FVG state",
+      "optional volume confirmation",
+      "previous day or opening-range liquidity sweep",
+      "order-block stacking"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing management appears to advance exits based on achieved R multiples or break-even progression.",
+    "position_management": "The script tracks active FVG zones, tap state, and per-trade variables for entry, stop, target, and setup reset logic.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "fair value gaps",
+      "previous day high/low",
+      "market structure",
+      "ATR",
+      "volume filter"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "visible code relies on multiple state flags and can be fragile",
+      "FVG and sweep logic can over-signal in choppy conditions"
+    ],
+    "confidence": 0.63
+  },
+  {
+    "script_id": "USER811c5b8998aa4f95aea8e7801be0d69c",
+    "summary": "Uses higher-timeframe imbalance and liquidity context to trade retracements or taps into fair value gap zones.",
+    "market_regime": "reversal",
+    "strategy_archetype": "liquidity_sweep_fvg_reversal",
+    "bias_logic": "Bias is built from higher-timeframe gap direction, prior day liquidity interactions, and structural swing context.",
+    "entry_trigger": "Entries are taken on a revisit, mitigation, or midpoint tap of a detected fair value gap after the sweep or directional setup forms.",
+    "confirmation_filters": [
+      "higher-timeframe FVG state",
+      "optional volume confirmation",
+      "previous day or opening-range liquidity sweep",
+      "order-block stacking"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing behavior is unclear from the visible code.",
+    "position_management": "The script tracks active FVG zones, tap state, and per-trade variables for entry, stop, target, and setup reset logic.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "fair value gaps",
+      "previous day high/low",
+      "market structure",
+      "ATR",
+      "volume filter"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "visible code relies on multiple state flags and can be fragile",
+      "FVG and sweep logic can over-signal in choppy conditions"
+    ],
+    "confidence": 0.63
+  }
+]

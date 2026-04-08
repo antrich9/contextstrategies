@@ -1,0 +1,168 @@
+[
+  {
+    "script_id": "USERc12d3e56d2fc47f994f586b2958bb64a",
+    "summary": "Uses a relatively simple directional trigger but emphasizes mechanical trailing and staged exit management.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "fib_retracement_trailing",
+    "bias_logic": "Bias is limited or indicator-driven, with trades mainly organized around the trigger setup and then managed through mechanical trailing rules.",
+    "entry_trigger": "Entry occurs when the core setup fires, typically from a fib retracement, trend indicator crossover, or directional momentum threshold.",
+    "confirmation_filters": [
+      "liquidity interaction or retracement setup"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing management appears to advance exits based on achieved R multiples or break-even progression.",
+    "position_management": "The defining feature is post-entry management, with stops and profit handling advanced mechanically as the trade moves in favor.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "automatic Fibonacci retracement"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "mechanical trailing can cut winners early in volatile conditions",
+      "entry edge may be weaker than the exit logic emphasis"
+    ],
+    "confidence": 0.61
+  },
+  {
+    "script_id": "USER7c990add3c5146b6adff83752f60365f",
+    "summary": "Uses a relatively simple directional trigger but emphasizes mechanical trailing and staged exit management.",
+    "market_regime": "trend",
+    "strategy_archetype": "supertrend_ema_trend",
+    "bias_logic": "Bias is limited or indicator-driven, with trades mainly organized around the trigger setup and then managed through mechanical trailing rules.",
+    "entry_trigger": "Entry occurs when the core setup fires, typically from a fib retracement, trend indicator crossover, or directional momentum threshold.",
+    "confirmation_filters": [
+      "Supertrend direction",
+      "EMA alignment"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing management appears to advance exits based on achieved R multiples or break-even progression.",
+    "position_management": "The defining feature is post-entry management, with stops and profit handling advanced mechanically as the trade moves in favor.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "Supertrend",
+      "EMA"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "mechanical trailing can cut winners early in volatile conditions",
+      "entry edge may be weaker than the exit logic emphasis"
+    ],
+    "confidence": 0.61
+  },
+  {
+    "script_id": "USER6e9eb1b26f184551a914011735690155",
+    "summary": "Uses a relatively simple directional trigger but emphasizes mechanical trailing and staged exit management.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "indicator_trailing_trend",
+    "bias_logic": "Bias is limited or indicator-driven, with trades mainly organized around the trigger setup and then managed through mechanical trailing rules.",
+    "entry_trigger": "Entry occurs when the core setup fires, typically from a fib retracement, trend indicator crossover, or directional momentum threshold.",
+    "confirmation_filters": [],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing management appears to advance exits based on achieved R multiples or break-even progression.",
+    "position_management": "The defining feature is post-entry management, with stops and profit handling advanced mechanically as the trade moves in favor.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "mechanical trailing can cut winners early in volatile conditions",
+      "entry edge may be weaker than the exit logic emphasis"
+    ],
+    "confidence": 0.61
+  },
+  {
+    "script_id": "USER2436c253d9e04c6682c2961749e8c123",
+    "summary": "Uses a relatively simple directional trigger but emphasizes mechanical trailing and staged exit management.",
+    "market_regime": "trend",
+    "strategy_archetype": "adx_trend_following",
+    "bias_logic": "Bias is limited or indicator-driven, with trades mainly organized around the trigger setup and then managed through mechanical trailing rules.",
+    "entry_trigger": "Entry occurs when the core setup fires, typically from a fib retracement, trend indicator crossover, or directional momentum threshold.",
+    "confirmation_filters": [
+      "ADX strength threshold"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing management appears to advance exits based on achieved R multiples or break-even progression.",
+    "position_management": "The defining feature is post-entry management, with stops and profit handling advanced mechanically as the trade moves in favor.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "ADX"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "mechanical trailing can cut winners early in volatile conditions",
+      "entry edge may be weaker than the exit logic emphasis"
+    ],
+    "confidence": 0.61
+  },
+  {
+    "script_id": "USERa9a7d1f564714ac9962b0dbcc1586ccc",
+    "summary": "Uses a relatively simple directional trigger but emphasizes mechanical trailing and staged exit management.",
+    "market_regime": "trend",
+    "strategy_archetype": "indicator_trailing_trend",
+    "bias_logic": "Bias is limited or indicator-driven, with trades mainly organized around the trigger setup and then managed through mechanical trailing rules.",
+    "entry_trigger": "Entry occurs when the core setup fires, typically from a fib retracement, trend indicator crossover, or directional momentum threshold.",
+    "confirmation_filters": [],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing management appears to advance exits based on achieved R multiples or break-even progression.",
+    "position_management": "The defining feature is post-entry management, with stops and profit handling advanced mechanically as the trade moves in favor.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "Ehlers instantaneous trendline"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "mechanical trailing can cut winners early in volatile conditions",
+      "entry edge may be weaker than the exit logic emphasis"
+    ],
+    "confidence": 0.61
+  }
+]

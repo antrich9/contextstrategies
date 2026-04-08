@@ -1,0 +1,182 @@
+[
+  {
+    "script_id": "USERc600083e2ef745818a2433557ddfc041",
+    "summary": "Trades around structural pivots, wave context, or key support and resistance reactions.",
+    "market_regime": "reversal",
+    "strategy_archetype": "support_resistance_reversal",
+    "bias_logic": "Bias comes from structure progression, support or resistance context, and in some variants wave-state interpretation plus volume alignment.",
+    "entry_trigger": "Entries trigger on structure-confirming patterns such as engulfing candles, wave continuation, or rejection from key levels.",
+    "confirmation_filters": [
+      "higher-timeframe structure alignment",
+      "market-structure confirmation",
+      "engulfing candle confirmation"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are fixed predefined profit objectives rather than adaptive exits.",
+    "trailing_logic": "No meaningful trailing logic is visible.",
+    "position_management": "Trade state is organized around structure pivots or pattern completion, then managed with ATR stops and fixed or R-based targets depending on the variant.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "market structure",
+      "support and resistance",
+      "engulfing candles"
+    ],
+    "risk_model": [
+      "atr_stop"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "pattern and wave labeling can be subjective or unstable",
+      "structure signals may arrive late after confirmation"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "script_id": "USERfd1322f0a5544dee9ef1a07d45b9720d",
+    "summary": "Trades around structural pivots, wave context, or key support and resistance reactions.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "elliott_wave_trend",
+    "bias_logic": "Bias comes from structure progression, support or resistance context, and in some variants wave-state interpretation plus volume alignment.",
+    "entry_trigger": "Entries trigger on structure-confirming patterns such as engulfing candles, wave continuation, or rejection from key levels.",
+    "confirmation_filters": [
+      "market-structure confirmation"
+    ],
+    "stop_loss_logic": "Stops are placed beyond the most recent swing or structural invalidation level.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "No meaningful trailing logic is visible.",
+    "position_management": "Trade state is organized around structure pivots or pattern completion, then managed with ATR stops and fixed or R-based targets depending on the variant.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "market structure",
+      "Elliott wave structure"
+    ],
+    "risk_model": [
+      "structure_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "pattern and wave labeling can be subjective or unstable",
+      "structure signals may arrive late after confirmation"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "script_id": "USERaa083291931d4f0e950131ab4410a344",
+    "summary": "Trades around structural pivots, wave context, or key support and resistance reactions.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "elliott_wave_trend",
+    "bias_logic": "Bias comes from structure progression, support or resistance context, and in some variants wave-state interpretation plus volume alignment.",
+    "entry_trigger": "Entries trigger on structure-confirming patterns such as engulfing candles, wave continuation, or rejection from key levels.",
+    "confirmation_filters": [
+      "higher-timeframe structure alignment",
+      "market-structure confirmation",
+      "volume confirmation"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing management appears to advance exits based on achieved R multiples or break-even progression.",
+    "position_management": "Trade state is organized around structure pivots or pattern completion, then managed with ATR stops and fixed or R-based targets depending on the variant.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "market structure",
+      "Elliott wave structure",
+      "Bollinger Bands",
+      "ATR"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "pattern and wave labeling can be subjective or unstable",
+      "structure signals may arrive late after confirmation"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "script_id": "USERf8d5fd6aa595460e896b5640f2eb2387",
+    "summary": "Trades around structural pivots, wave context, or key support and resistance reactions.",
+    "market_regime": "reversal",
+    "strategy_archetype": "market_structure_breakout",
+    "bias_logic": "Bias comes from structure progression, support or resistance context, and in some variants wave-state interpretation plus volume alignment.",
+    "entry_trigger": "Entries trigger on structure-confirming patterns such as engulfing candles, wave continuation, or rejection from key levels.",
+    "confirmation_filters": [
+      "market-structure confirmation",
+      "volume confirmation"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing behavior is unclear from the visible code.",
+    "position_management": "Trade state is organized around structure pivots or pattern completion, then managed with ATR stops and fixed or R-based targets depending on the variant.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "market structure",
+      "ATR"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "pattern and wave labeling can be subjective or unstable",
+      "structure signals may arrive late after confirmation"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "script_id": "USERbeadf8763fce41a5bc5be29ad0b101ce",
+    "summary": "Trades around structural pivots, wave context, or key support and resistance reactions.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "elliott_wave_trend",
+    "bias_logic": "Bias comes from structure progression, support or resistance context, and in some variants wave-state interpretation plus volume alignment.",
+    "entry_trigger": "Entries trigger on structure-confirming patterns such as engulfing candles, wave continuation, or rejection from key levels.",
+    "confirmation_filters": [
+      "market-structure confirmation",
+      "volume confirmation"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing behavior is unclear from the visible code.",
+    "position_management": "Trade state is organized around structure pivots or pattern completion, then managed with ATR stops and fixed or R-based targets depending on the variant.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "market structure",
+      "Elliott wave structure",
+      "ATR"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "pattern and wave labeling can be subjective or unstable",
+      "structure signals may arrive late after confirmation"
+    ],
+    "confidence": 0.57
+  }
+]

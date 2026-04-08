@@ -1,0 +1,183 @@
+[
+  {
+    "script_id": "USERd58e68ef8efe4e45836dcb91977477c5",
+    "summary": "Follows established trend conditions with indicator alignment and ATR-based risk controls.",
+    "market_regime": "trend",
+    "strategy_archetype": "trend_filter_pullback",
+    "bias_logic": "Bias is defined by the direction of trend filters and smoothed momentum indicators, only trading when the composite trend state agrees.",
+    "entry_trigger": "Entries occur when price and the selected trend indicators align for continuation, with ATR-based risk framing around the signal.",
+    "confirmation_filters": [
+      "stiffness or trend persistence filter",
+      "T3 trend direction"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "No meaningful trailing logic is visible.",
+    "position_management": "The strategy sizes risk around ATR and holds trend-following positions until stop, target, or a reversal condition invalidates the setup.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "ATR",
+      "t3",
+      "stiffness"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "trend filters can lag and miss the early part of a move",
+      "performance usually degrades in sideways regimes"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "script_id": "USER3578956ae1f24fddb65cb7af5f8ea71d",
+    "summary": "Follows established trend conditions with indicator alignment and ATR-based risk controls.",
+    "market_regime": "trend",
+    "strategy_archetype": "indicator_combo_trend_following",
+    "bias_logic": "Bias is defined by the direction of trend filters and smoothed momentum indicators, only trading when the composite trend state agrees.",
+    "entry_trigger": "Entries occur when price and the selected trend indicators align for continuation, with ATR-based risk framing around the signal.",
+    "confirmation_filters": [
+      "Trendilo confirmation",
+      "T3 trend direction"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing behavior is unclear from the visible code.",
+    "position_management": "The strategy sizes risk around ATR and holds trend-following positions until stop, target, or a reversal condition invalidates the setup.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "ATR",
+      "t3",
+      "trendilo"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "trend filters can lag and miss the early part of a move",
+      "performance usually degrades in sideways regimes"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "script_id": "USER923f5a9fd58649579c737a64e6f2cdc5",
+    "summary": "Follows established trend conditions with indicator alignment and ATR-based risk controls.",
+    "market_regime": "trend",
+    "strategy_archetype": "indicator_combo_trend_following",
+    "bias_logic": "Bias is defined by the direction of trend filters and smoothed momentum indicators, only trading when the composite trend state agrees.",
+    "entry_trigger": "Entries occur when price and the selected trend indicators align for continuation, with ATR-based risk framing around the signal.",
+    "confirmation_filters": [],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing behavior is unclear from the visible code.",
+    "position_management": "The strategy sizes risk around ATR and holds trend-following positions until stop, target, or a reversal condition invalidates the setup.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "ATR"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "trend filters can lag and miss the early part of a move",
+      "performance usually degrades in sideways regimes"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "script_id": "USER2ae18ca48a3648b08a0244070e6ac80b",
+    "summary": "Follows established trend conditions with indicator alignment and ATR-based risk controls.",
+    "market_regime": "trend",
+    "strategy_archetype": "trend_filter_pullback",
+    "bias_logic": "Bias is defined by the direction of trend filters and smoothed momentum indicators, only trading when the composite trend state agrees.",
+    "entry_trigger": "Entries occur when price and the selected trend indicators align for continuation, with ATR-based risk framing around the signal.",
+    "confirmation_filters": [
+      "stiffness or trend persistence filter",
+      "Trendilo confirmation",
+      "Ehlers trend filter confirmation"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing management appears to advance exits based on achieved R multiples or break-even progression.",
+    "position_management": "The strategy sizes risk around ATR and holds trend-following positions until stop, target, or a reversal condition invalidates the setup.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "ATR",
+      "trendilo",
+      "stiffness",
+      "ehlers"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "trend filters can lag and miss the early part of a move",
+      "performance usually degrades in sideways regimes"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "script_id": "USERe4d528c8e57d427e80ca4323c4c083aa",
+    "summary": "Follows established trend conditions with indicator alignment and ATR-based risk controls.",
+    "market_regime": "trend",
+    "strategy_archetype": "trend_filter_pullback",
+    "bias_logic": "Bias is defined by the direction of trend filters and smoothed momentum indicators, only trading when the composite trend state agrees.",
+    "entry_trigger": "Entries occur when price and the selected trend indicators align for continuation, with ATR-based risk framing around the signal.",
+    "confirmation_filters": [
+      "stiffness or trend persistence filter",
+      "Trendilo confirmation",
+      "Jurik moving average slope"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing management appears to advance exits based on achieved R multiples or break-even progression.",
+    "position_management": "The strategy sizes risk around ATR and holds trend-following positions until stop, target, or a reversal condition invalidates the setup.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "ATR",
+      "trendilo",
+      "stiffness",
+      "Jurik moving average"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "trend filters can lag and miss the early part of a move",
+      "performance usually degrades in sideways regimes"
+    ],
+    "confidence": 0.66
+  }
+]

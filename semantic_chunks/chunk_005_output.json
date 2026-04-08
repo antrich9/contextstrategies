@@ -1,0 +1,173 @@
+[
+  {
+    "script_id": "USERa36d461271334ec9b41335de7b0e3c0c",
+    "summary": "Trades directional continuation when price breaks a defined level with trend confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "trend_continuation_breakout",
+    "bias_logic": "Bias comes from trend filters and breakout direction, often using channel, momentum, or confirmation indicators to define trend continuation.",
+    "entry_trigger": "Entry triggers on a breakout or continuation pattern once trend-aligned conditions and the strategy threshold are satisfied.",
+    "confirmation_filters": [
+      "order-block or momentum confirmation",
+      "MACD trend confirmation"
+    ],
+    "stop_loss_logic": "Stops are placed beyond the most recent swing or structural invalidation level.",
+    "take_profit_logic": "Targets are fixed predefined profit objectives rather than adaptive exits.",
+    "trailing_logic": "No meaningful trailing logic is visible.",
+    "position_management": "Positions are managed with fixed stop and target distances, with some variants also escalating exits as R multiples are reached.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "trend filter",
+      "breakout level",
+      "MACD"
+    ],
+    "risk_model": [
+      "structure_stop"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "breakout systems are vulnerable to false breaks in noisy markets",
+      "indicator stacks can delay entries after the move begins"
+    ],
+    "confidence": 0.59
+  },
+  {
+    "script_id": "USER1f132dce9ae4447d8de4c3b376502cb3",
+    "summary": "Trades directional continuation when price breaks a defined level with trend confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "trend_continuation_breakout",
+    "bias_logic": "Bias comes from trend filters and breakout direction, often using channel, momentum, or confirmation indicators to define trend continuation.",
+    "entry_trigger": "Entry triggers on a breakout or continuation pattern once trend-aligned conditions and the strategy threshold are satisfied.",
+    "confirmation_filters": [],
+    "stop_loss_logic": "Stops are placed beyond the most recent swing or structural invalidation level.",
+    "take_profit_logic": "Targets are fixed predefined profit objectives rather than adaptive exits.",
+    "trailing_logic": "No meaningful trailing logic is visible.",
+    "position_management": "Positions are managed with fixed stop and target distances, with some variants also escalating exits as R multiples are reached.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "trend filter",
+      "breakout level"
+    ],
+    "risk_model": [
+      "structure_stop"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "breakout systems are vulnerable to false breaks in noisy markets",
+      "indicator stacks can delay entries after the move begins"
+    ],
+    "confidence": 0.59
+  },
+  {
+    "script_id": "USERba63954651104eecbf3dee7ba9b48eb6",
+    "summary": "Trades directional continuation when price breaks a defined level with trend confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "trend_continuation_breakout",
+    "bias_logic": "Bias comes from trend filters and breakout direction, often using channel, momentum, or confirmation indicators to define trend continuation.",
+    "entry_trigger": "Entry triggers on a breakout or continuation pattern once trend-aligned conditions and the strategy threshold are satisfied.",
+    "confirmation_filters": [],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing management appears to advance exits based on achieved R multiples or break-even progression.",
+    "position_management": "Positions are managed with fixed stop and target distances, with some variants also escalating exits as R multiples are reached.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "trend filter",
+      "breakout level",
+      "SSL",
+      "Trendilo"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "breakout systems are vulnerable to false breaks in noisy markets",
+      "indicator stacks can delay entries after the move begins"
+    ],
+    "confidence": 0.59
+  },
+  {
+    "script_id": "USEReedaebd2b9cc486eb655526162d107b1",
+    "summary": "Trades directional continuation when price breaks a defined level with trend confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "volatility_breakout_trend",
+    "bias_logic": "Bias comes from trend filters and breakout direction, often using channel, momentum, or confirmation indicators to define trend continuation.",
+    "entry_trigger": "Entry triggers on a breakout or continuation pattern once trend-aligned conditions and the strategy threshold are satisfied.",
+    "confirmation_filters": [
+      "order-block or momentum confirmation"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing behavior is unclear from the visible code.",
+    "position_management": "Positions are managed with fixed stop and target distances, with some variants also escalating exits as R multiples are reached.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "trend filter",
+      "breakout level",
+      "momentum composite"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "breakout systems are vulnerable to false breaks in noisy markets",
+      "indicator stacks can delay entries after the move begins"
+    ],
+    "confidence": 0.59
+  },
+  {
+    "script_id": "USER6c98bb4d505a4173a4c80bd7c01cae86",
+    "summary": "Trades directional continuation when price breaks a defined level with trend confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "trend_continuation_breakout",
+    "bias_logic": "Bias comes from trend filters and breakout direction, often using channel, momentum, or confirmation indicators to define trend continuation.",
+    "entry_trigger": "Entry triggers on a breakout or continuation pattern once trend-aligned conditions and the strategy threshold are satisfied.",
+    "confirmation_filters": [],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing management appears to advance exits based on achieved R multiples or break-even progression.",
+    "position_management": "Positions are managed with fixed stop and target distances, with some variants also escalating exits as R multiples are reached.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "trend filter",
+      "breakout level",
+      "SSL",
+      "Trendilo"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "breakout systems are vulnerable to false breaks in noisy markets",
+      "indicator stacks can delay entries after the move begins"
+    ],
+    "confidence": 0.59
+  }
+]

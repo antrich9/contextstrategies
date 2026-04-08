@@ -1,0 +1,180 @@
+[
+  {
+    "script_id": "USER2fc85e3fa3994104bd1e245cffe1218b",
+    "summary": "Combines session or trend context with volume confirmation to take directional setups.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "session_fvg_volume",
+    "bias_logic": "Bias is driven by session context or trend-filter direction and is strengthened by volume-based confirmation.",
+    "entry_trigger": "Entries require a volume-backed continuation or FVG event inside the configured trading window.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "session or hour window filter"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Profit targets are projected using ATR-based expansion from entry.",
+    "trailing_logic": "No meaningful trailing logic is visible.",
+    "position_management": "The strategy combines a time-window gate with volume and trend state, then manages positions with ATR-based stops and non-trailing exits.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "volume filter",
+      "fair value gaps"
+    ],
+    "risk_model": [
+      "atr_stop"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "volume-confirmed systems can miss fast moves without participation",
+      "session restrictions reduce trade frequency and portability"
+    ],
+    "confidence": 0.62
+  },
+  {
+    "script_id": "USER26ba10e061b74e0b97325b2cdda2a46b",
+    "summary": "Combines session or trend context with volume confirmation to take directional setups.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "volume_trend_continuation",
+    "bias_logic": "Bias is driven by session context or trend-filter direction and is strengthened by volume-based confirmation.",
+    "entry_trigger": "Entries require a volume-backed continuation or FVG event inside the configured trading window.",
+    "confirmation_filters": [
+      "volume confirmation"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing behavior is unclear from the visible code.",
+    "position_management": "The strategy combines a time-window gate with volume and trend state, then manages positions with ATR-based stops and non-trailing exits.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "volume filter",
+      "Hawkeye volume logic",
+      "Trendilo",
+      "Jurik moving average"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "volume-confirmed systems can miss fast moves without participation",
+      "session restrictions reduce trade frequency and portability"
+    ],
+    "confidence": 0.62
+  },
+  {
+    "script_id": "USER11cba874a7ba4032af32e1be79d0d929",
+    "summary": "Combines session or trend context with volume confirmation to take directional setups.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "volume_trend_continuation",
+    "bias_logic": "Bias is driven by session context or trend-filter direction and is strengthened by volume-based confirmation.",
+    "entry_trigger": "Entries require a volume-backed continuation or FVG event inside the configured trading window.",
+    "confirmation_filters": [
+      "volume confirmation"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing behavior is unclear from the visible code.",
+    "position_management": "The strategy combines a time-window gate with volume and trend state, then manages positions with ATR-based stops and non-trailing exits.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "volume filter",
+      "Hawkeye volume logic",
+      "Trendilo",
+      "Ehlers filter"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "volume-confirmed systems can miss fast moves without participation",
+      "session restrictions reduce trade frequency and portability"
+    ],
+    "confidence": 0.62
+  },
+  {
+    "script_id": "USERf51445e95d6e4afc87f27fed5b54440e",
+    "summary": "Combines session or trend context with volume confirmation to take directional setups.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "volume_trend_continuation",
+    "bias_logic": "Bias is driven by session context or trend-filter direction and is strengthened by volume-based confirmation.",
+    "entry_trigger": "Entries require a volume-backed continuation or FVG event inside the configured trading window.",
+    "confirmation_filters": [
+      "volume confirmation"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing management appears to advance exits based on achieved R multiples or break-even progression.",
+    "position_management": "The strategy combines a time-window gate with volume and trend state, then manages positions with ATR-based stops and non-trailing exits.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "volume filter",
+      "Hawkeye volume logic",
+      "Trendilo",
+      "Ehlers filter"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "volume-confirmed systems can miss fast moves without participation",
+      "session restrictions reduce trade frequency and portability"
+    ],
+    "confidence": 0.62
+  },
+  {
+    "script_id": "USER98ee8b9e0e9744398071a7f217d2b310",
+    "summary": "Combines session or trend context with volume confirmation to take directional setups.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "volume_trend_continuation",
+    "bias_logic": "Bias is driven by session context or trend-filter direction and is strengthened by volume-based confirmation.",
+    "entry_trigger": "Entries require a volume-backed continuation or FVG event inside the configured trading window.",
+    "confirmation_filters": [
+      "volume confirmation"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing management appears to advance exits based on achieved R multiples or break-even progression.",
+    "position_management": "The strategy combines a time-window gate with volume and trend state, then manages positions with ATR-based stops and non-trailing exits.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "volume filter",
+      "Hawkeye volume logic"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "volume-confirmed systems can miss fast moves without participation",
+      "session restrictions reduce trade frequency and portability"
+    ],
+    "confidence": 0.62
+  }
+]

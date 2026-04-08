@@ -1,0 +1,179 @@
+[
+  {
+    "script_id": "USER6e45a14d4b5340ceacb1ddfd787d18f0",
+    "summary": "Looks for liquidity sweeps and fair value gap reactions around mapped context zones.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "liquidity_zone_fvg_reversion",
+    "bias_logic": "Bias is formed from recent liquidity grabs, zone interactions, and whether price is operating above or below the active context area.",
+    "entry_trigger": "Entries are triggered when price sweeps liquidity and reacts through a fair value gap or defined liquidity zone.",
+    "confirmation_filters": [
+      "session timing filter",
+      "buy-side or sell-side liquidity sweep",
+      "trend or moving-average direction filter"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "No meaningful trailing logic is visible.",
+    "position_management": "The script tracks active liquidity zones and FVG areas, then resets or invalidates setups once mitigation or session conditions change.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "liquidity zones",
+      "fair value gaps"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "liquidity maps can generate many overlapping levels",
+      "session-based edges may decay outside intended markets"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "script_id": "USERac30d0010b614a3f848f4bb8500f870a",
+    "summary": "Looks for liquidity sweeps and fair value gap reactions around mapped context zones.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "liquidity_zone_fvg_reversion",
+    "bias_logic": "Bias is formed from recent liquidity grabs, zone interactions, and whether price is operating above or below the active context area.",
+    "entry_trigger": "Entries are triggered when price sweeps liquidity and reacts through a fair value gap or defined liquidity zone.",
+    "confirmation_filters": [
+      "session timing filter",
+      "buy-side or sell-side liquidity sweep",
+      "trend or moving-average direction filter"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "No meaningful trailing logic is visible.",
+    "position_management": "The script tracks active liquidity zones and FVG areas, then resets or invalidates setups once mitigation or session conditions change.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "liquidity zones",
+      "fair value gaps"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "liquidity maps can generate many overlapping levels",
+      "session-based edges may decay outside intended markets"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "script_id": "USERca1177d4a666460a9bde97f4e5ed470a",
+    "summary": "Looks for liquidity sweeps and fair value gap reactions around mapped context zones.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "liquidity_zone_fvg_reversion",
+    "bias_logic": "Bias is formed from recent liquidity grabs, zone interactions, and whether price is operating above or below the active context area.",
+    "entry_trigger": "Entries are triggered when price sweeps liquidity and reacts through a fair value gap or defined liquidity zone.",
+    "confirmation_filters": [
+      "session timing filter",
+      "buy-side or sell-side liquidity sweep"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "No meaningful trailing logic is visible.",
+    "position_management": "The script tracks active liquidity zones and FVG areas, then resets or invalidates setups once mitigation or session conditions change.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "liquidity zones",
+      "fair value gaps"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "liquidity maps can generate many overlapping levels",
+      "session-based edges may decay outside intended markets"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "script_id": "USERa76124a34ece4d9394ab98286e7ef869",
+    "summary": "Looks for liquidity sweeps and fair value gap reactions around mapped context zones.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "liquidity_zone_fvg_reversion",
+    "bias_logic": "Bias is formed from recent liquidity grabs, zone interactions, and whether price is operating above or below the active context area.",
+    "entry_trigger": "Entries are triggered when price sweeps liquidity and reacts through a fair value gap or defined liquidity zone.",
+    "confirmation_filters": [
+      "buy-side or sell-side liquidity sweep"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing behavior is unclear from the visible code.",
+    "position_management": "The script tracks active liquidity zones and FVG areas, then resets or invalidates setups once mitigation or session conditions change.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "liquidity zones",
+      "fair value gaps"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "liquidity maps can generate many overlapping levels",
+      "session-based edges may decay outside intended markets"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "script_id": "USERaa777ccc005942648d5d88e5545c1525",
+    "summary": "Looks for liquidity sweeps and fair value gap reactions around mapped context zones.",
+    "market_regime": "reversal",
+    "strategy_archetype": "ema_inversion_reversal",
+    "bias_logic": "Bias is formed from recent liquidity grabs, zone interactions, and whether price is operating above or below the active context area.",
+    "entry_trigger": "Entries are triggered when price sweeps liquidity and reacts through a fair value gap or defined liquidity zone.",
+    "confirmation_filters": [
+      "session timing filter",
+      "buy-side or sell-side liquidity sweep",
+      "trend or moving-average direction filter"
+    ],
+    "stop_loss_logic": "Stop placement is not fully visible and appears to rely on nearby structure or volatility.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "No meaningful trailing logic is visible.",
+    "position_management": "The script tracks active liquidity zones and FVG areas, then resets or invalidates setups once mitigation or session conditions change.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "liquidity zones",
+      "fair value gaps",
+      "EMA stack inversion"
+    ],
+    "risk_model": [
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "liquidity maps can generate many overlapping levels",
+      "session-based edges may decay outside intended markets"
+    ],
+    "confidence": 0.6
+  }
+]

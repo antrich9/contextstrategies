@@ -1,0 +1,183 @@
+[
+  {
+    "script_id": "USERa76a2c4a351c4765b38d0ad4ec43bdb2",
+    "summary": "Trades around structural pivots, wave context, or key support and resistance reactions.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "elliott_wave_trend",
+    "bias_logic": "Bias comes from structure progression, support or resistance context, and in some variants wave-state interpretation plus volume alignment.",
+    "entry_trigger": "Entries trigger on structure-confirming patterns such as engulfing candles, wave continuation, or rejection from key levels.",
+    "confirmation_filters": [
+      "market-structure confirmation",
+      "volume confirmation"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing management appears to advance exits based on achieved R multiples or break-even progression.",
+    "position_management": "Trade state is organized around structure pivots or pattern completion, then managed with ATR stops and fixed or R-based targets depending on the variant.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "market structure",
+      "Elliott wave structure",
+      "ATR"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "pattern and wave labeling can be subjective or unstable",
+      "structure signals may arrive late after confirmation"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "script_id": "USERd5c19d401cd346a1a440b5d471a7132f",
+    "summary": "Trades around structural pivots, wave context, or key support and resistance reactions.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "elliott_wave_trend",
+    "bias_logic": "Bias comes from structure progression, support or resistance context, and in some variants wave-state interpretation plus volume alignment.",
+    "entry_trigger": "Entries trigger on structure-confirming patterns such as engulfing candles, wave continuation, or rejection from key levels.",
+    "confirmation_filters": [
+      "market-structure confirmation",
+      "volume confirmation"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing management appears to advance exits based on achieved R multiples or break-even progression.",
+    "position_management": "Trade state is organized around structure pivots or pattern completion, then managed with ATR stops and fixed or R-based targets depending on the variant.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "supporting",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "market structure",
+      "Elliott wave structure",
+      "ATR"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "pattern and wave labeling can be subjective or unstable",
+      "structure signals may arrive late after confirmation"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "script_id": "USER71314a8dd01941c8b712a3b97276b59c",
+    "summary": "Trades around structural pivots, wave context, or key support and resistance reactions.",
+    "market_regime": "reversal",
+    "strategy_archetype": "key_level_rejection",
+    "bias_logic": "Bias comes from structure progression, support or resistance context, and in some variants wave-state interpretation plus volume alignment.",
+    "entry_trigger": "Entries trigger on structure-confirming patterns such as engulfing candles, wave continuation, or rejection from key levels.",
+    "confirmation_filters": [
+      "market-structure confirmation"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "Trailing management appears to advance exits based on achieved R multiples or break-even progression.",
+    "position_management": "Trade state is organized around structure pivots or pattern completion, then managed with ATR stops and fixed or R-based targets depending on the variant.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "market structure"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "pattern and wave labeling can be subjective or unstable",
+      "structure signals may arrive late after confirmation"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "script_id": "USERad37b69d97fb469aa95c9e6862b1d350",
+    "summary": "Looks for liquidity sweeps and fair value gap reactions around mapped context zones.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "session_liquidity_sweep",
+    "bias_logic": "Bias is formed from recent liquidity grabs, zone interactions, and whether price is operating above or below the active context area.",
+    "entry_trigger": "Entries are triggered when price sweeps liquidity and reacts through a fair value gap or defined liquidity zone.",
+    "confirmation_filters": [
+      "session timing filter",
+      "buy-side or sell-side liquidity sweep",
+      "trend or moving-average direction filter"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "No meaningful trailing logic is visible.",
+    "position_management": "The script tracks active liquidity zones and FVG areas, then resets or invalidates setups once mitigation or session conditions change.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "liquidity zones",
+      "fair value gaps",
+      "Asian session range"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "london_session_fx"
+    ],
+    "weaknesses": [
+      "liquidity maps can generate many overlapping levels",
+      "session-based edges may decay outside intended markets"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "script_id": "USER756a79ac8dab486a900e632017f29619",
+    "summary": "Looks for liquidity sweeps and fair value gap reactions around mapped context zones.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "session_liquidity_sweep",
+    "bias_logic": "Bias is formed from recent liquidity grabs, zone interactions, and whether price is operating above or below the active context area.",
+    "entry_trigger": "Entries are triggered when price sweeps liquidity and reacts through a fair value gap or defined liquidity zone.",
+    "confirmation_filters": [
+      "session timing filter",
+      "buy-side or sell-side liquidity sweep"
+    ],
+    "stop_loss_logic": "Stops are ATR-based using a configurable multiple or nearby volatility buffer.",
+    "take_profit_logic": "Targets are set as fixed reward multiples from the initial risk distance.",
+    "trailing_logic": "No meaningful trailing logic is visible.",
+    "position_management": "The script tracks active liquidity zones and FVG areas, then resets or invalidates setups once mitigation or session conditions change.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "liquidity zones",
+      "fair value gaps",
+      "Asian session range"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "london_session_fx"
+    ],
+    "weaknesses": [
+      "liquidity maps can generate many overlapping levels",
+      "session-based edges may decay outside intended markets"
+    ],
+    "confidence": 0.6
+  }
+]
