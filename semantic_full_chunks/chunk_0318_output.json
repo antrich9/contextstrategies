@@ -1,0 +1,178 @@
+[
+  {
+    "script_id": "USER7a2efab5910d43db9b16e652222d6937",
+    "summary": "Strategy trades rule-based entries with systematic risk and target rules.",
+    "market_regime": "trend",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "with local trend filters",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "nan"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "ema",
+      "rsi"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR-based stops can expand during volatility spikes."
+    ],
+    "confidence": 0.76
+  },
+  {
+    "script_id": "USER85866c2eb5be453891c8d47c45630f2c",
+    "summary": "Strategy trades rule-based entries with systematic risk and target rules.",
+    "market_regime": "trend",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "with local trend filters",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "momentum confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "ema",
+      "sma",
+      "rsi"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR-based stops can expand during volatility spikes."
+    ],
+    "confidence": 0.76
+  },
+  {
+    "script_id": "USER71e03f975df944ef94fbd67480eb8e1e",
+    "summary": "Strategy trades rule-based entries with systematic risk and target rules.",
+    "market_regime": "trend",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "with local trend filters",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "nan"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "ema",
+      "sma",
+      "rsi"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR-based stops can expand during volatility spikes."
+    ],
+    "confidence": 0.76
+  },
+  {
+    "script_id": "USER9e52200aa84f4a138e96607dfd7dd902",
+    "summary": "Strategy trades fair value gap retests with systematic risk and target rules.",
+    "market_regime": "trend",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "with local trend filters",
+    "entry_trigger": "Entry follows a retest or tap of a fair value gap.",
+    "confirmation_filters": [
+      "volume confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "required",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "ema",
+      "sma",
+      "rsi",
+      "volume",
+      "fvg"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Signal quality may degrade on instruments with unreliable volume data.",
+      "ATR-based stops can expand during volatility spikes."
+    ],
+    "confidence": 0.76
+  },
+  {
+    "script_id": "USERe9a277407f7a4fc4a7ad8fbf479657ad",
+    "summary": "Strategy trades rule-based entries with systematic risk and target rules.",
+    "market_regime": "trend",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "with local trend filters",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "nan"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "ema",
+      "rsi"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR-based stops can expand during volatility spikes."
+    ],
+    "confidence": 0.68
+  }
+]

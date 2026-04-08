@@ -1,0 +1,196 @@
+[
+  {
+    "script_id": "USER200b0b9190894323990047fce9603b03",
+    "summary": "Strategy trades rule-based entries with systematic risk and target rules.",
+    "market_regime": "trend",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "Higher timeframe levels or structure set directional bias, with local trend filters",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "higher timeframe confirmation",
+      "structure confirmation",
+      "momentum confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "ema",
+      "rsi",
+      "pivot structure"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "structure_stop"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR-based stops can expand during volatility spikes.",
+      "Multi-timeframe dependencies can introduce timing mismatch or repaint risk if not handled carefully."
+    ],
+    "confidence": 0.8
+  },
+  {
+    "script_id": "USERd7afc495070c497e9df1aa7e2016acc6",
+    "summary": "Strategy trades order-block alignment with systematic risk and target rules.",
+    "market_regime": "trend",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "with local trend filters",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "order block alignment",
+      "structure confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "required",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "sma",
+      "rsi",
+      "volume",
+      "orderblock",
+      "pivot structure"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "structure_stop"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Signal quality may degrade on instruments with unreliable volume data.",
+      "ATR-based stops can expand during volatility spikes."
+    ],
+    "confidence": 0.76
+  },
+  {
+    "script_id": "USER6cd0db7abc644b36840991328cab777a",
+    "summary": "Strategy trades order-block alignment with systematic risk and target rules.",
+    "market_regime": "trend",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "Higher timeframe levels or structure set directional bias, with local trend filters",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "higher timeframe confirmation",
+      "order block alignment",
+      "structure confirmation",
+      "momentum confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "none",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "ema",
+      "rsi",
+      "orderblock",
+      "session window",
+      "pivot structure"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "structure_stop"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR-based stops can expand during volatility spikes.",
+      "Multi-timeframe dependencies can introduce timing mismatch or repaint risk if not handled carefully."
+    ],
+    "confidence": 0.8
+  },
+  {
+    "script_id": "USERbe37821f012e425bb0be00774aefce95",
+    "summary": "Strategy trades rule-based entries with systematic risk and target rules.",
+    "market_regime": "trend",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "Directional bias is not fully explicit in the visible code.",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "structure confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit logic is not fully clear from the visible code.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "rsi",
+      "pivot structure"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "structure_stop"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR-based stops can expand during volatility spikes."
+    ],
+    "confidence": 0.76
+  },
+  {
+    "script_id": "USER9c28061269cb42da9586ca525ba0355c",
+    "summary": "Strategy trades order-block alignment with systematic risk and target rules.",
+    "market_regime": "trend",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "Directional bias is not fully explicit in the visible code.",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "order block alignment",
+      "structure confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "none",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "rsi",
+      "orderblock",
+      "session window",
+      "pivot structure"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "structure_stop"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR-based stops can expand during volatility spikes."
+    ],
+    "confidence": 0.76
+  }
+]

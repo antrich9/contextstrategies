@@ -1,0 +1,226 @@
+[
+  {
+    "script_id": "USER76cd959377574eacace1c38e105fa0d4",
+    "summary": "Breakout strategy that trades Donchian/range breaks with higher timeframe alignment with volume, higher confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "htf_donchian_breakout",
+    "bias_logic": "Bias is aligned to higher timeframe direction or higher timeframe breakout context.",
+    "entry_trigger": "Entry triggers on a break of Donchian or recent range extremes, usually after filter alignment.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "higher timeframe confirmation",
+      "liquidity sweep condition",
+      "market structure confirmation",
+      "momentum confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "Trade management appears to move stops by R-milestones or break-even logic.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk. Trade management appears to move stops by R-milestones or break-even logic.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "required",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "rsi",
+      "ema",
+      "sma",
+      "bollinger_bands",
+      "trendilo",
+      "ssl",
+      "volume"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "btc_4h_trend"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "Higher timeframe alignment can add lag and reduce trade frequency.",
+      "ATR stops can widen after volatility spikes.",
+      "Volume filters may reject valid moves in thin or synthetic markets."
+    ],
+    "confidence": 0.77
+  },
+  {
+    "script_id": "USER1210f44466e344ecab3f3f8237d42ce7",
+    "summary": "Breakout strategy that trades Donchian/range breaks with higher timeframe alignment with volume, higher confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "htf_donchian_breakout",
+    "bias_logic": "Bias is aligned to higher timeframe direction or higher timeframe breakout context.",
+    "entry_trigger": "Entry triggers on a break of Donchian or recent range extremes, usually after filter alignment.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "higher timeframe confirmation",
+      "liquidity sweep condition",
+      "market structure confirmation",
+      "momentum confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "Trade management appears to move stops by R-milestones or break-even logic.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk. Trade management appears to move stops by R-milestones or break-even logic.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "required",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "rsi",
+      "alma",
+      "ema",
+      "sma",
+      "wma",
+      "hma",
+      "bollinger_bands"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "btc_4h_trend"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "Higher timeframe alignment can add lag and reduce trade frequency.",
+      "ATR stops can widen after volatility spikes.",
+      "Volume filters may reject valid moves in thin or synthetic markets."
+    ],
+    "confidence": 0.77
+  },
+  {
+    "script_id": "USERbedcd16b307d4c0c9f3a4cc537134b2a",
+    "summary": "Breakout strategy that trades Donchian/range breaks in the direction of trend filters with volume, session confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "session_donchian_breakout",
+    "bias_logic": "Trend bias comes from directional filters using alma, ema, sma.",
+    "entry_trigger": "Entry triggers on a break of Donchian or recent range extremes, usually after filter alignment.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "session timing filter",
+      "momentum confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "Trade management appears to move stops by R-milestones or break-even logic.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk. Trade management appears to move stops by R-milestones or break-even logic.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "required",
+    "long_short_mode": "long_only",
+    "key_indicators": [
+      "atr",
+      "rsi",
+      "alma",
+      "ema",
+      "sma",
+      "bollinger_bands",
+      "keltner_channels",
+      "ttm_squeeze"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "london_session_fx"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "Performance may depend heavily on the chosen session window.",
+      "ATR stops can widen after volatility spikes.",
+      "Volume filters may reject valid moves in thin or synthetic markets."
+    ],
+    "confidence": 0.77
+  },
+  {
+    "script_id": "USERb6a3d6bb41b74520a96be2aab59f9acb",
+    "summary": "Breakout strategy that trades Donchian/range breaks with higher timeframe alignment with volume, higher confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "htf_donchian_breakout",
+    "bias_logic": "Bias is aligned to higher timeframe direction or higher timeframe breakout context.",
+    "entry_trigger": "Entry triggers on a break of Donchian or recent range extremes, usually after filter alignment.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "higher timeframe confirmation",
+      "liquidity sweep condition",
+      "market structure confirmation",
+      "momentum confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "Trade management appears to move stops by R-milestones or break-even logic.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk. Trade management appears to move stops by R-milestones or break-even logic.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "required",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "rsi",
+      "ema",
+      "sma",
+      "wma",
+      "hma",
+      "bollinger_bands",
+      "trendilo"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "btc_4h_trend"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "Higher timeframe alignment can add lag and reduce trade frequency.",
+      "ATR stops can widen after volatility spikes.",
+      "Volume filters may reject valid moves in thin or synthetic markets."
+    ],
+    "confidence": 0.77
+  },
+  {
+    "script_id": "USER456c27611b594786908317ec77c7b4ac",
+    "summary": "Breakout strategy that trades Donchian/range breaks in the direction of trend filters.",
+    "market_regime": "breakout",
+    "strategy_archetype": "trend_donchian_breakout",
+    "bias_logic": "Trend bias comes from directional filters using alma, trendilo, sma.",
+    "entry_trigger": "Entry triggers on a break of Donchian or recent range extremes, usually after filter alignment.",
+    "confirmation_filters": [],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "Trailing behavior is unclear from the available code.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk. Trailing behavior is unclear from the available code.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "rsi",
+      "alma",
+      "sma",
+      "bollinger_bands",
+      "keltner_channels",
+      "ttm_squeeze",
+      "trendilo"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "ATR stops can widen after volatility spikes."
+    ],
+    "confidence": 0.74
+  }
+]

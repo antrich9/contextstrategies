@@ -1,0 +1,187 @@
+[
+  {
+    "script_id": "USERca1177d4a666460a9bde97f4e5ed470a",
+    "summary": "Rule-based strategy built around structure bias fvg tap. Entries require volume confirmation, structure confirmation.",
+    "market_regime": "unknown",
+    "strategy_archetype": "structure_bias_fvg_tap",
+    "bias_logic": "Bias comes from recent swing structure, breakout levels, or retracement location.",
+    "entry_trigger": "Entry trigger is partially ambiguous from the visible code.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "structure confirmation",
+      "liquidity sweep condition",
+      "session timing filter"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "required",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "sma",
+      "volume",
+      "pivots"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR stops can widen after volatility spikes.",
+      "Signal quality may degrade on instruments with unreliable volume data.",
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.85
+  },
+  {
+    "script_id": "USERa76124a34ece4d9394ab98286e7ef869",
+    "summary": "Rule-based strategy built around fibonacci retracement entry. Entries require volume confirmation, structure confirmation.",
+    "market_regime": "unknown",
+    "strategy_archetype": "fibonacci_retracement_entry",
+    "bias_logic": "Bias comes from recent swing structure, breakout levels, or retracement location.",
+    "entry_trigger": "Long entries trigger when price retraces to the configured Fibonacci level.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "structure confirmation",
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "required",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "volume",
+      "fibonacci",
+      "pivots"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR stops can widen after volatility spikes.",
+      "Signal quality may degrade on instruments with unreliable volume data.",
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.85
+  },
+  {
+    "script_id": "USERaa777ccc005942648d5d88e5545c1525",
+    "summary": "Rule-based strategy built around trend filter fvg tap. Entries require liquidity sweep condition, session timing filter.",
+    "market_regime": "unknown",
+    "strategy_archetype": "trend_filter_fvg_tap",
+    "bias_logic": "Trend bias comes from directional filters using ema.",
+    "entry_trigger": "Entry trigger is partially ambiguous from the visible code.",
+    "confirmation_filters": [
+      "liquidity sweep condition",
+      "session timing filter"
+    ],
+    "stop_loss_logic": "Stop loss is defined with a fixed stop order, but the exact basis is only partly clear.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is defined with a fixed stop order, but the exact basis is only partly clear. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "ema"
+    ],
+    "risk_model": [
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "london_session_fx"
+    ],
+    "weaknesses": [
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.8
+  },
+  {
+    "script_id": "USER626ad5687ba54007bcf45fcae8dec9b0",
+    "summary": "Rule-based strategy built around fibonacci retracement entry. Entries require volume confirmation, structure confirmation.",
+    "market_regime": "unknown",
+    "strategy_archetype": "fibonacci_retracement_entry",
+    "bias_logic": "Bias comes from recent swing structure, breakout levels, or retracement location.",
+    "entry_trigger": "Long entries trigger when price retraces to the configured Fibonacci level.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "structure confirmation",
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is placed beyond a recent swing, channel, or structural reference.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "Trailing logic is present but only partly clear.",
+    "position_management": "Stop loss is placed beyond a recent swing, channel, or structural reference. Take profit is set as a fixed reward multiple of initial risk. Trailing logic is present but only partly clear.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "required",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "ema",
+      "sma",
+      "volume",
+      "fibonacci",
+      "pivots"
+    ],
+    "risk_model": [
+      "structure_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Signal quality may degrade on instruments with unreliable volume data."
+    ],
+    "confidence": 0.85
+  },
+  {
+    "script_id": "USER60f4a0fa1a7a4273833ee6ea6a8f63cf",
+    "summary": "Rule-based strategy built around trend filter fvg tap. Entries require liquidity sweep condition, session timing filter.",
+    "market_regime": "unknown",
+    "strategy_archetype": "trend_filter_fvg_tap",
+    "bias_logic": "Trend bias comes from directional filters using ema.",
+    "entry_trigger": "Entry trigger is partially ambiguous from the visible code.",
+    "confirmation_filters": [
+      "liquidity sweep condition",
+      "session timing filter"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "ema"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "london_session_fx"
+    ],
+    "weaknesses": [
+      "ATR stops can widen after volatility spikes.",
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.8
+  }
+]

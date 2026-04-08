@@ -1,0 +1,189 @@
+[
+  {
+    "script_id": "USER15a3966099044a7792a996f534a6699a",
+    "summary": "Rule-based strategy built around htf bias fvg tap. Entries require higher timeframe confirmation, liquidity sweep condition.",
+    "market_regime": "unknown",
+    "strategy_archetype": "htf_bias_fvg_tap",
+    "bias_logic": "Directional bias is gated by higher timeframe or external market context plus local trend filters.",
+    "entry_trigger": "Entry trigger is partially ambiguous from the visible code.",
+    "confirmation_filters": [
+      "higher timeframe confirmation",
+      "liquidity sweep condition",
+      "session timing filter"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "Trailing logic is present but only partly clear.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk. Trailing logic is present but only partly clear.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "none",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR stops can widen after volatility spikes."
+    ],
+    "confidence": 0.8
+  },
+  {
+    "script_id": "USER929fece731e64bd28b8f9ed0fe076c24",
+    "summary": "Rule-based strategy built around htf bias fvg tap. Entries require volume confirmation, higher timeframe confirmation.",
+    "market_regime": "unknown",
+    "strategy_archetype": "htf_bias_fvg_tap",
+    "bias_logic": "Directional bias is gated by higher timeframe or external market context plus local trend filters.",
+    "entry_trigger": "Entry trigger is partially ambiguous from the visible code.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "higher timeframe confirmation",
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "required",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "sma",
+      "volume"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR stops can widen after volatility spikes.",
+      "Signal quality may degrade on instruments with unreliable volume data.",
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.85
+  },
+  {
+    "script_id": "USERad8c1b0bb6594a938d6638f4d131b6ff",
+    "summary": "Rule-based strategy built around htf bias fvg tap. Entries require volume confirmation, higher timeframe confirmation.",
+    "market_regime": "unknown",
+    "strategy_archetype": "htf_bias_fvg_tap",
+    "bias_logic": "Directional bias is gated by higher timeframe or external market context plus local trend filters.",
+    "entry_trigger": "Entry trigger is partially ambiguous from the visible code.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "higher timeframe confirmation",
+      "structure confirmation",
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "Trailing logic is present but only partly clear.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk. Trailing logic is present but only partly clear.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "required",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "supertrend"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR stops can widen after volatility spikes.",
+      "Signal quality may degrade on instruments with unreliable volume data."
+    ],
+    "confidence": 0.8
+  },
+  {
+    "script_id": "USER2bb8579e2c9a400faaef198fec6c3d2a",
+    "summary": "Rule-based strategy built around htf bias fvg tap. Entries require volume confirmation, higher timeframe confirmation.",
+    "market_regime": "unknown",
+    "strategy_archetype": "htf_bias_fvg_tap",
+    "bias_logic": "Directional bias is gated by higher timeframe or external market context plus local trend filters.",
+    "entry_trigger": "Entry trigger is partially ambiguous from the visible code.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "higher timeframe confirmation",
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "Trailing logic is present but only partly clear.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk. Trailing logic is present but only partly clear.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "required",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "sma",
+      "volume"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r",
+      "trailing_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR stops can widen after volatility spikes.",
+      "Signal quality may degrade on instruments with unreliable volume data."
+    ],
+    "confidence": 0.85
+  },
+  {
+    "script_id": "USER811c5b8998aa4f95aea8e7801be0d69c",
+    "summary": "Rule-based strategy built around htf bias fvg tap. Entries require volume confirmation, higher timeframe confirmation.",
+    "market_regime": "unknown",
+    "strategy_archetype": "htf_bias_fvg_tap",
+    "bias_logic": "Directional bias is gated by higher timeframe or external market context plus local trend filters.",
+    "entry_trigger": "Entry trigger is partially ambiguous from the visible code.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "higher timeframe confirmation",
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "required",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "sma",
+      "volume"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR stops can widen after volatility spikes.",
+      "Signal quality may degrade on instruments with unreliable volume data.",
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.85
+  }
+]

@@ -1,0 +1,195 @@
+[
+  {
+    "script_id": "USER6abcd4e331c9438ab7d6f5abe835a928",
+    "summary": "Breakout strategy built around trend donchian breakout. Entries require volume confirmation, adx strength filter.",
+    "market_regime": "breakout",
+    "strategy_archetype": "trend_donchian_breakout",
+    "bias_logic": "Trend bias comes from directional filters using ema, sma, macd, adx.",
+    "entry_trigger": "Entries trigger on breaks of Donchian or recent range extremes once filters align.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "adx strength filter",
+      "vfi trend confirmation",
+      "macd confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "required",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "ema",
+      "sma",
+      "macd",
+      "adx",
+      "dmi",
+      "vfi",
+      "volume"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "ATR stops can widen after volatility spikes.",
+      "Signal quality may degrade on instruments with unreliable volume data."
+    ],
+    "confidence": 0.85
+  },
+  {
+    "script_id": "USER4702ab28444f49abbecc3257d45f825b",
+    "summary": "Breakout strategy built around trend donchian breakout. Entries require higher timeframe confirmation, liquidity sweep condition.",
+    "market_regime": "breakout",
+    "strategy_archetype": "trend_donchian_breakout",
+    "bias_logic": "Directional bias is gated by higher timeframe or external market context plus local trend filters.",
+    "entry_trigger": "Entries trigger on breaks of Donchian or recent range extremes once filters align.",
+    "confirmation_filters": [
+      "higher timeframe confirmation",
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "supporting",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "ema",
+      "sma",
+      "wma",
+      "hma",
+      "vwma",
+      "donchian",
+      "jma"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "btc_4h_trend"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "ATR stops can widen after volatility spikes.",
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.85
+  },
+  {
+    "script_id": "USERd869575ddc7941a4a2ef0ef2ac2b3eb2",
+    "summary": "Breakout strategy built around fibonacci retracement entry. Entries require structure confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "fibonacci_retracement_entry",
+    "bias_logic": "Bias comes from recent swing structure, breakout levels, or retracement location.",
+    "entry_trigger": "Long entries trigger when price retraces to the configured Fibonacci level.",
+    "confirmation_filters": [
+      "structure confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is placed beyond a recent swing, channel, or structural reference.",
+    "take_profit_logic": "Take profit uses a fixed limit target based on predefined distance or percentage.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is placed beyond a recent swing, channel, or structural reference. Take profit uses a fixed limit target based on predefined distance or percentage.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "long_only",
+    "key_indicators": [
+      "fibonacci"
+    ],
+    "risk_model": [
+      "structure_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.8
+  },
+  {
+    "script_id": "USERed4173a1c8f748e0983a3ff16622f8e5",
+    "summary": "Breakout strategy built around volume profile poc cross. Entries require volume confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "volume_profile_poc_cross",
+    "bias_logic": "Trend bias comes from local trend filters.",
+    "entry_trigger": "Entries trigger on price crossing the volume-profile POC, long above and short below.",
+    "confirmation_filters": [
+      "volume confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is placed beyond a recent swing, channel, or structural reference.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is placed beyond a recent swing, channel, or structural reference. Take profit is set as a fixed reward multiple of initial risk. Opposing signals close the current position before reversal.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "required",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "volume",
+      "volume_profile"
+    ],
+    "risk_model": [
+      "structure_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "Signal quality may degrade on instruments with unreliable volume data.",
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.8
+  },
+  {
+    "script_id": "USER097fa68a47294ec9abcb074bb4c89f72",
+    "summary": "Breakout strategy built around trend donchian breakout.",
+    "market_regime": "breakout",
+    "strategy_archetype": "trend_donchian_breakout",
+    "bias_logic": "Trend bias comes from directional filters using sma, alma, trendilo, ehlers_two_pole.",
+    "entry_trigger": "Entries trigger on breaks of Donchian or recent range extremes once filters align.",
+    "confirmation_filters": [],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "sma",
+      "alma",
+      "bbands",
+      "keltner",
+      "ttm_squeeze",
+      "trendilo",
+      "ehlers_two_pole"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "ATR stops can widen after volatility spikes.",
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.82
+  }
+]

@@ -1,0 +1,220 @@
+[
+  {
+    "script_id": "USERfb20178ac2a349d7b11e4e7997227d7f",
+    "summary": "Strategy trades fair value gap retests, previous-day liquidity sweeps, order-block alignment, session windows with systematic risk and target rules.",
+    "market_regime": "reversal",
+    "strategy_archetype": "liquidity_sweep_fvg_retracement",
+    "bias_logic": "Higher timeframe levels or structure set directional bias, after a prior high or low sweep, with local trend filters",
+    "entry_trigger": "Entry follows a retest or tap of a fair value gap aligned with an order block after liquidity has been swept.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "session timing filter",
+      "higher timeframe confirmation",
+      "liquidity sweep condition",
+      "order block alignment",
+      "structure confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "required",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "sma",
+      "rsi",
+      "volume",
+      "fvg",
+      "session window"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "london_session_fx"
+    ],
+    "weaknesses": [
+      "Performance is sensitive to session timing and timezone handling.",
+      "Signal quality may degrade on instruments with unreliable volume data.",
+      "ATR-based stops can expand during volatility spikes.",
+      "Multi-timeframe dependencies can introduce timing mismatch or repaint risk if not handled carefully."
+    ],
+    "confidence": 0.8
+  },
+  {
+    "script_id": "USER1cf2d5ee689143e6a0cadc954cedd1af",
+    "summary": "Strategy trades fair value gap retests, previous-day liquidity sweeps, order-block alignment, session windows with systematic risk and target rules.",
+    "market_regime": "reversal",
+    "strategy_archetype": "liquidity_sweep_fvg_retracement",
+    "bias_logic": "Higher timeframe levels or structure set directional bias, after a prior high or low sweep, with local trend filters",
+    "entry_trigger": "Entry follows a retest or tap of a fair value gap aligned with an order block after liquidity has been swept.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "session timing filter",
+      "higher timeframe confirmation",
+      "liquidity sweep condition",
+      "order block alignment",
+      "structure confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "required",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "sma",
+      "rsi",
+      "volume",
+      "fvg",
+      "session window"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "london_session_fx"
+    ],
+    "weaknesses": [
+      "Performance is sensitive to session timing and timezone handling.",
+      "Signal quality may degrade on instruments with unreliable volume data.",
+      "ATR-based stops can expand during volatility spikes.",
+      "Multi-timeframe dependencies can introduce timing mismatch or repaint risk if not handled carefully."
+    ],
+    "confidence": 0.8
+  },
+  {
+    "script_id": "USER4e7b7c5ede28400399d3a592b803926d",
+    "summary": "Strategy trades fair value gap retests, previous-day liquidity sweeps, order-block alignment, session windows with systematic risk and target rules.",
+    "market_regime": "reversal",
+    "strategy_archetype": "liquidity_sweep_fvg_retracement",
+    "bias_logic": "Higher timeframe levels or structure set directional bias, after a prior high or low sweep, with local trend filters",
+    "entry_trigger": "Entry follows a retest or tap of a fair value gap aligned with an order block after liquidity has been swept.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "session timing filter",
+      "higher timeframe confirmation",
+      "liquidity sweep condition",
+      "order block alignment",
+      "structure confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "required",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "sma",
+      "rsi",
+      "volume",
+      "fvg",
+      "session window"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "london_session_fx"
+    ],
+    "weaknesses": [
+      "Performance is sensitive to session timing and timezone handling.",
+      "Signal quality may degrade on instruments with unreliable volume data.",
+      "ATR-based stops can expand during volatility spikes.",
+      "Multi-timeframe dependencies can introduce timing mismatch or repaint risk if not handled carefully."
+    ],
+    "confidence": 0.8
+  },
+  {
+    "script_id": "USER7ee5d094c1fe4f4880a90106377d917d",
+    "summary": "Strategy trades fair value gap retests, previous-day liquidity sweeps, session windows with systematic risk and target rules.",
+    "market_regime": "reversal",
+    "strategy_archetype": "liquidity_sweep_fvg_retracement",
+    "bias_logic": "Higher timeframe levels or structure set directional bias, after a prior high or low sweep, with local trend filters",
+    "entry_trigger": "Entry follows a retest or tap of a fair value gap after liquidity has been swept.",
+    "confirmation_filters": [
+      "session timing filter",
+      "higher timeframe confirmation",
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop placement is not fully clear from the visible code.",
+    "take_profit_logic": "Take profit logic is not fully clear from the visible code.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "none",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "ema",
+      "rsi",
+      "fvg",
+      "session window",
+      "liquidity sweep"
+    ],
+    "risk_model": [
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "london_session_fx"
+    ],
+    "weaknesses": [
+      "Performance is sensitive to session timing and timezone handling.",
+      "Multi-timeframe dependencies can introduce timing mismatch or repaint risk if not handled carefully."
+    ],
+    "confidence": 0.8
+  },
+  {
+    "script_id": "USER6b88bf2f6c9a4820858c7de5cf7c3aeb",
+    "summary": "Strategy trades fair value gap retests, previous-day liquidity sweeps, order-block alignment, session windows with systematic risk and target rules.",
+    "market_regime": "reversal",
+    "strategy_archetype": "liquidity_sweep_fvg_retracement",
+    "bias_logic": "Higher timeframe levels or structure set directional bias, after a prior high or low sweep, with local trend filters",
+    "entry_trigger": "Entry follows a retest or tap of a fair value gap aligned with an order block after liquidity has been swept.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "session timing filter",
+      "higher timeframe confirmation",
+      "liquidity sweep condition",
+      "order block alignment",
+      "structure confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "required",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "sma",
+      "rsi",
+      "volume",
+      "fvg",
+      "session window"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "london_session_fx"
+    ],
+    "weaknesses": [
+      "Performance is sensitive to session timing and timezone handling.",
+      "Signal quality may degrade on instruments with unreliable volume data.",
+      "ATR-based stops can expand during volatility spikes.",
+      "Multi-timeframe dependencies can introduce timing mismatch or repaint risk if not handled carefully."
+    ],
+    "confidence": 0.8
+  }
+]

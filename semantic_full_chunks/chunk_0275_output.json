@@ -1,0 +1,174 @@
+[
+  {
+    "script_id": "USER208f86d560ad48abbdc2a03878fd01ec",
+    "summary": "Strategy trades fair value gap retests with systematic risk and target rules.",
+    "market_regime": "breakout",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "Directional bias is not fully explicit in the visible code.",
+    "entry_trigger": "Entry follows a retest or tap of a fair value gap.",
+    "confirmation_filters": [
+      "nan"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "rsi",
+      "fvg"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR-based stops can expand during volatility spikes."
+    ],
+    "confidence": 0.76
+  },
+  {
+    "script_id": "USERc30f9c2de8ad4171bab538b361c65e85",
+    "summary": "Strategy trades fair value gap retests with systematic risk and target rules.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "Directional bias is not fully explicit in the visible code.",
+    "entry_trigger": "Entry follows a retest or tap of a fair value gap.",
+    "confirmation_filters": [
+      "nan"
+    ],
+    "stop_loss_logic": "Stop placement is not fully clear from the visible code.",
+    "take_profit_logic": "Take profit logic is not fully clear from the visible code.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "long_only",
+    "key_indicators": [
+      "rsi",
+      "fvg"
+    ],
+    "risk_model": [
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Visible code is truncated, so some trading rules may be missing."
+    ],
+    "confidence": 0.68
+  },
+  {
+    "script_id": "USERb45c4a3f9e5940d897a14ca71047da80",
+    "summary": "Strategy trades fair value gap retests with systematic risk and target rules.",
+    "market_regime": "hybrid",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "Directional bias is not fully explicit in the visible code.",
+    "entry_trigger": "Entry follows a retest or tap of a fair value gap.",
+    "confirmation_filters": [
+      "structure confirmation"
+    ],
+    "stop_loss_logic": "Stop placement is not fully clear from the visible code.",
+    "take_profit_logic": "Take profit logic is not fully clear from the visible code.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "sma",
+      "rsi",
+      "fvg",
+      "pivot structure"
+    ],
+    "risk_model": [
+      "structure_stop"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Visible code is truncated, so some trading rules may be missing."
+    ],
+    "confidence": 0.76
+  },
+  {
+    "script_id": "USERb94fab4ad9a140ea832e69d0a59a53bc",
+    "summary": "Strategy trades fair value gap retests, session windows with systematic risk and target rules.",
+    "market_regime": "trend",
+    "strategy_archetype": "session_fvg_retracement",
+    "bias_logic": "with local trend filters",
+    "entry_trigger": "Entry follows a retest or tap of a fair value gap.",
+    "confirmation_filters": [
+      "session timing filter"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "none",
+    "long_short_mode": "long_only",
+    "key_indicators": [
+      "atr",
+      "ema",
+      "sma",
+      "rsi",
+      "fvg",
+      "session window"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "london_session_fx"
+    ],
+    "weaknesses": [
+      "Performance is sensitive to session timing and timezone handling.",
+      "ATR-based stops can expand during volatility spikes."
+    ],
+    "confidence": 0.76
+  },
+  {
+    "script_id": "USER1bc1308dd5904092b67d85f4b8bcc2a0",
+    "summary": "Strategy trades rule-based entries with systematic risk and target rules.",
+    "market_regime": "unknown",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "Higher timeframe levels or structure set directional bias",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "higher timeframe confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "sma",
+      "rsi"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR-based stops can expand during volatility spikes."
+    ],
+    "confidence": 0.76
+  }
+]

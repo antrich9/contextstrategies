@@ -1,0 +1,192 @@
+[
+  {
+    "script_id": "USER2528980e61a24acb94d374c77ef7a133",
+    "summary": "Rule-based strategy built around trend filter other. Entries require liquidity sweep condition.",
+    "market_regime": "unknown",
+    "strategy_archetype": "trend_filter_other",
+    "bias_logic": "Trend bias comes from directional filters using ema, sma, donchian.",
+    "entry_trigger": "Entry trigger is partially ambiguous from the visible code.",
+    "confirmation_filters": [
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is placed beyond a recent swing, channel, or structural reference.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is placed beyond a recent swing, channel, or structural reference. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "supporting",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "ema",
+      "sma",
+      "wma",
+      "hma",
+      "vwma",
+      "donchian"
+    ],
+    "risk_model": [
+      "structure_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.85
+  },
+  {
+    "script_id": "USER1b2622f81f8c4ebd85d1587838d30f05",
+    "summary": "Rule-based strategy built around trend filter other. Entries require liquidity sweep condition.",
+    "market_regime": "unknown",
+    "strategy_archetype": "trend_filter_other",
+    "bias_logic": "Trend bias comes from directional filters using ema, sma, donchian.",
+    "entry_trigger": "Entry trigger is partially ambiguous from the visible code.",
+    "confirmation_filters": [
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is placed beyond a recent swing, channel, or structural reference.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is placed beyond a recent swing, channel, or structural reference. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "supporting",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "ema",
+      "sma",
+      "wma",
+      "hma",
+      "vwma",
+      "donchian"
+    ],
+    "risk_model": [
+      "structure_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.85
+  },
+  {
+    "script_id": "USER887628bc8be84afc8ffa564a59725bdf",
+    "summary": "Rule-based strategy built around trend filter other. Entries require liquidity sweep condition.",
+    "market_regime": "unknown",
+    "strategy_archetype": "trend_filter_other",
+    "bias_logic": "Trend bias comes from directional filters using ema, sma, donchian.",
+    "entry_trigger": "Entry trigger is partially ambiguous from the visible code.",
+    "confirmation_filters": [
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is placed beyond a recent swing, channel, or structural reference.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is placed beyond a recent swing, channel, or structural reference. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "supporting",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "ema",
+      "sma",
+      "wma",
+      "hma",
+      "vwma",
+      "donchian"
+    ],
+    "risk_model": [
+      "structure_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.85
+  },
+  {
+    "script_id": "USER460ba21acc1e485b918b9e566c2e5a4a",
+    "summary": "Rule-based strategy built around trend filter other. Entries require liquidity sweep condition.",
+    "market_regime": "unknown",
+    "strategy_archetype": "trend_filter_other",
+    "bias_logic": "Trend bias comes from directional filters using ema, sma, donchian.",
+    "entry_trigger": "Entry trigger is partially ambiguous from the visible code.",
+    "confirmation_filters": [
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is placed beyond a recent swing, channel, or structural reference.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is placed beyond a recent swing, channel, or structural reference. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "supporting",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "ema",
+      "sma",
+      "wma",
+      "hma",
+      "vwma",
+      "donchian"
+    ],
+    "risk_model": [
+      "structure_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.85
+  },
+  {
+    "script_id": "USER67e6c9d53f004274aeddb4edf9fe2aa9",
+    "summary": "Rule-based strategy built around trend filter other. Entries require liquidity sweep condition.",
+    "market_regime": "unknown",
+    "strategy_archetype": "trend_filter_other",
+    "bias_logic": "Trend bias comes from directional filters using ema, sma, donchian.",
+    "entry_trigger": "Entry trigger is partially ambiguous from the visible code.",
+    "confirmation_filters": [
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is placed beyond a recent swing, channel, or structural reference.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is placed beyond a recent swing, channel, or structural reference. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "supporting",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "ema",
+      "sma",
+      "wma",
+      "hma",
+      "vwma",
+      "donchian"
+    ],
+    "risk_model": [
+      "structure_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.85
+  }
+]

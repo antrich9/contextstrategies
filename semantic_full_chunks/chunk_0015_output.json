@@ -1,0 +1,182 @@
+[
+  {
+    "script_id": "USER68c2153d10da49109088bedefe61132e",
+    "summary": "Breakout strategy that trades range expansions with volume, liquidity confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "range_breakout",
+    "bias_logic": "No strong separate bias model is clear beyond the breakout conditions.",
+    "entry_trigger": "Entry triggers on a range breakout of recent highs or lows after filters align.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is placed beyond recent swing structure or breakout boundary.",
+    "take_profit_logic": "Take profit uses a fixed limit target based on predefined distance or channel level.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is placed beyond recent swing structure or breakout boundary. Take profit uses a fixed limit target based on predefined distance or channel level.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "required",
+    "long_short_mode": "long_only",
+    "key_indicators": [
+      "rsi",
+      "sma",
+      "ssl",
+      "volume"
+    ],
+    "risk_model": [
+      "structure_stop"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "Volume filters may reject valid moves in thin or synthetic markets."
+    ],
+    "confidence": 0.72
+  },
+  {
+    "script_id": "USERa6b2895433034cb893bff7aeb4e5c104",
+    "summary": "Breakout strategy that trades range expansions with volume, liquidity confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "range_breakout",
+    "bias_logic": "No strong separate bias model is clear beyond the breakout conditions.",
+    "entry_trigger": "Entry triggers on a range breakout of recent highs or lows after filters align.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is placed beyond recent swing structure or breakout boundary.",
+    "take_profit_logic": "Take profit uses a fixed limit target based on predefined distance or channel level.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is placed beyond recent swing structure or breakout boundary. Take profit uses a fixed limit target based on predefined distance or channel level.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "required",
+    "long_short_mode": "long_only",
+    "key_indicators": [
+      "rsi",
+      "sma",
+      "ssl",
+      "volume"
+    ],
+    "risk_model": [
+      "structure_stop"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "Volume filters may reject valid moves in thin or synthetic markets."
+    ],
+    "confidence": 0.72
+  },
+  {
+    "script_id": "USERb79e1a199bb5452fa0b9ee54f45fc4e1",
+    "summary": "Breakout strategy that trades range expansions with volume, liquidity confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "range_breakout",
+    "bias_logic": "No strong separate bias model is clear beyond the breakout conditions.",
+    "entry_trigger": "Entry triggers on a range breakout of recent highs or lows after filters align.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is placed beyond recent swing structure or breakout boundary.",
+    "take_profit_logic": "Take profit uses a fixed limit target based on predefined distance or channel level.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is placed beyond recent swing structure or breakout boundary. Take profit uses a fixed limit target based on predefined distance or channel level.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "required",
+    "long_short_mode": "long_only",
+    "key_indicators": [
+      "rsi",
+      "sma",
+      "ssl",
+      "volume"
+    ],
+    "risk_model": [
+      "structure_stop"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "Volume filters may reject valid moves in thin or synthetic markets."
+    ],
+    "confidence": 0.72
+  },
+  {
+    "script_id": "USER3264bcb7b83a4c87be5683159d7b2cee",
+    "summary": "Breakout strategy that trades range expansions with volume, liquidity confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "range_breakout",
+    "bias_logic": "No strong separate bias model is clear beyond the breakout conditions.",
+    "entry_trigger": "Entry triggers on a range breakout of recent highs or lows after filters align.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is placed beyond recent swing structure or breakout boundary.",
+    "take_profit_logic": "Take profit uses a fixed limit target based on predefined distance or channel level.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is placed beyond recent swing structure or breakout boundary. Take profit uses a fixed limit target based on predefined distance or channel level.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "required",
+    "long_short_mode": "long_only",
+    "key_indicators": [
+      "rsi",
+      "sma",
+      "ssl",
+      "volume"
+    ],
+    "risk_model": [
+      "structure_stop"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "Volume filters may reject valid moves in thin or synthetic markets."
+    ],
+    "confidence": 0.72
+  },
+  {
+    "script_id": "USER484b6d6653c14ad8b4d0b64a64d266db",
+    "summary": "Breakout strategy that trades range expansions with volume, liquidity confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "range_breakout",
+    "bias_logic": "No strong separate bias model is clear beyond the breakout conditions.",
+    "entry_trigger": "Entry triggers on a range breakout of recent highs or lows after filters align.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is placed beyond recent swing structure or breakout boundary.",
+    "take_profit_logic": "Take profit uses a fixed limit target based on predefined distance or channel level.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is placed beyond recent swing structure or breakout boundary. Take profit uses a fixed limit target based on predefined distance or channel level.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "required",
+    "long_short_mode": "long_only",
+    "key_indicators": [
+      "rsi",
+      "sma",
+      "ssl",
+      "volume"
+    ],
+    "risk_model": [
+      "structure_stop"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "Volume filters may reject valid moves in thin or synthetic markets."
+    ],
+    "confidence": 0.72
+  }
+]

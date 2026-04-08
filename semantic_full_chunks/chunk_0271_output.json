@@ -1,0 +1,168 @@
+[
+  {
+    "script_id": "USER365792269b654d5fb7c51e72fd5e4b0b",
+    "summary": "Strategy trades session windows with systematic risk and target rules.",
+    "market_regime": "unknown",
+    "strategy_archetype": "session_fvg_retracement",
+    "bias_logic": "Directional bias is not fully explicit in the visible code.",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "session timing filter"
+    ],
+    "stop_loss_logic": "Stop placement is not fully clear from the visible code.",
+    "take_profit_logic": "Take profit logic is not fully clear from the visible code.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "none",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "rsi",
+      "session window"
+    ],
+    "risk_model": [
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "london_session_fx"
+    ],
+    "weaknesses": [
+      "Performance is sensitive to session timing and timezone handling."
+    ],
+    "confidence": 0.76
+  },
+  {
+    "script_id": "USERb14f21dd4e394b528855a0a700599f1e",
+    "summary": "Strategy trades session windows with systematic risk and target rules.",
+    "market_regime": "unknown",
+    "strategy_archetype": "session_fvg_retracement",
+    "bias_logic": "Directional bias is not fully explicit in the visible code.",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "session timing filter"
+    ],
+    "stop_loss_logic": "Stop placement is not fully clear from the visible code.",
+    "take_profit_logic": "Take profit logic is not fully clear from the visible code.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "none",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "rsi",
+      "session window"
+    ],
+    "risk_model": [
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "london_session_fx"
+    ],
+    "weaknesses": [
+      "Performance is sensitive to session timing and timezone handling."
+    ],
+    "confidence": 0.76
+  },
+  {
+    "script_id": "USER72b4b084c1a24618a55072b51b8fd19d",
+    "summary": "Strategy trades session windows with systematic risk and target rules.",
+    "market_regime": "unknown",
+    "strategy_archetype": "session_fvg_retracement",
+    "bias_logic": "Directional bias is not fully explicit in the visible code.",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "session timing filter"
+    ],
+    "stop_loss_logic": "Stop placement is not fully clear from the visible code.",
+    "take_profit_logic": "Take profit logic is not fully clear from the visible code.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "none",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "rsi",
+      "session window"
+    ],
+    "risk_model": [
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "london_session_fx"
+    ],
+    "weaknesses": [
+      "Performance is sensitive to session timing and timezone handling."
+    ],
+    "confidence": 0.76
+  },
+  {
+    "script_id": "USER249b7a7edde9483e9ee390b96f7f6f87",
+    "summary": "Strategy trades previous-day liquidity sweeps with systematic risk and target rules.",
+    "market_regime": "reversal",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "after a prior high or low sweep",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit logic is not fully clear from the visible code.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "sma",
+      "rsi",
+      "pivot structure"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "structure_stop"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR-based stops can expand during volatility spikes."
+    ],
+    "confidence": 0.76
+  },
+  {
+    "script_id": "USERbcb94eee146b4b218b1b02c03d80ca07",
+    "summary": "Strategy trades previous-day liquidity sweeps with systematic risk and target rules.",
+    "market_regime": "reversal",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "after a prior high or low sweep",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit logic is not fully clear from the visible code.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "sma",
+      "rsi",
+      "pivot structure"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "structure_stop"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR-based stops can expand during volatility spikes."
+    ],
+    "confidence": 0.76
+  }
+]

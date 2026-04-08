@@ -1,0 +1,191 @@
+[
+  {
+    "script_id": "USER197b29453f8149ef926aa45ca0c056bb",
+    "summary": "Breakout strategy built around structure bias range break. Entries require structure confirmation, liquidity sweep condition.",
+    "market_regime": "breakout",
+    "strategy_archetype": "structure_bias_range_break",
+    "bias_logic": "Bias comes from recent swing structure, breakout levels, or retracement location.",
+    "entry_trigger": "Entry trigger is partially ambiguous from the visible code.",
+    "confirmation_filters": [
+      "structure confirmation",
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit uses a fixed limit target based on predefined distance or percentage.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit uses a fixed limit target based on predefined distance or percentage.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "sma",
+      "pivots"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "ATR stops can widen after volatility spikes.",
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.85
+  },
+  {
+    "script_id": "USERd16c989b3a274c608dbddc88d63e9906",
+    "summary": "Breakout strategy built around trend donchian breakout. Entries require volume confirmation, liquidity sweep condition.",
+    "market_regime": "breakout",
+    "strategy_archetype": "trend_donchian_breakout",
+    "bias_logic": "Trend bias comes from directional filters using ema, sma, donchian.",
+    "entry_trigger": "Entries trigger on breaks of Donchian or recent range extremes once filters align.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "liquidity sweep condition",
+      "vfi trend confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "required",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "atr",
+      "ema",
+      "sma",
+      "wma",
+      "hma",
+      "vwma",
+      "donchian",
+      "vfi"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "ATR stops can widen after volatility spikes.",
+      "Signal quality may degrade on instruments with unreliable volume data."
+    ],
+    "confidence": 0.85
+  },
+  {
+    "script_id": "USER8ade4819d6e3498eac1d2cc154ace900",
+    "summary": "Breakout strategy built around structure bias range break. Entries require structure confirmation, liquidity sweep condition.",
+    "market_regime": "breakout",
+    "strategy_archetype": "structure_bias_range_break",
+    "bias_logic": "Bias comes from recent swing structure, breakout levels, or retracement location.",
+    "entry_trigger": "Entry trigger is partially ambiguous from the visible code.",
+    "confirmation_filters": [
+      "structure confirmation",
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit uses a fixed limit target based on predefined distance or percentage.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit uses a fixed limit target based on predefined distance or percentage.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "pivots"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "ATR stops can widen after volatility spikes.",
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.8
+  },
+  {
+    "script_id": "USER7db62184b477490184ba45345529e3d9",
+    "summary": "Breakout strategy built around structure bias range break. Entries require structure confirmation, liquidity sweep condition.",
+    "market_regime": "breakout",
+    "strategy_archetype": "structure_bias_range_break",
+    "bias_logic": "Bias comes from recent swing structure, breakout levels, or retracement location.",
+    "entry_trigger": "Entry trigger is partially ambiguous from the visible code.",
+    "confirmation_filters": [
+      "structure confirmation",
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit uses a fixed limit target based on predefined distance or percentage.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit uses a fixed limit target based on predefined distance or percentage.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "pivots"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "ATR stops can widen after volatility spikes.",
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.8
+  },
+  {
+    "script_id": "USER49427a30f2f04a4bb1dfc8560a93406e",
+    "summary": "Breakout strategy built around structure bias range break. Entries require structure confirmation, liquidity sweep condition.",
+    "market_regime": "breakout",
+    "strategy_archetype": "structure_bias_range_break",
+    "bias_logic": "Bias comes from recent swing structure, breakout levels, or retracement location.",
+    "entry_trigger": "Entry trigger is partially ambiguous from the visible code.",
+    "confirmation_filters": [
+      "structure confirmation",
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit uses a fixed limit target based on predefined distance or percentage.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit uses a fixed limit target based on predefined distance or percentage.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "hma",
+      "pivots"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "ATR stops can widen after volatility spikes.",
+      "Without adaptive trailing, open profits can be given back before exit."
+    ],
+    "confidence": 0.85
+  }
+]

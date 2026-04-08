@@ -1,0 +1,203 @@
+[
+  {
+    "script_id": "USER0dcacbdb0129420d8c0699a76f158ad7",
+    "summary": "Breakout strategy that trades Donchian/range breaks with higher timeframe alignment with higher, liquidity confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "htf_donchian_breakout",
+    "bias_logic": "Bias is aligned to higher timeframe direction or higher timeframe breakout context.",
+    "entry_trigger": "Entry triggers on a break of Donchian or recent range extremes, usually after filter alignment.",
+    "confirmation_filters": [
+      "higher timeframe confirmation",
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit uses a fixed limit target based on predefined distance or channel level.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit uses a fixed limit target based on predefined distance or channel level.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "none",
+    "long_short_mode": "long_only",
+    "key_indicators": [
+      "atr",
+      "rsi",
+      "ema",
+      "ssl"
+    ],
+    "risk_model": [
+      "atr_stop"
+    ],
+    "suitable_markets": [
+      "btc_4h_trend"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "Higher timeframe alignment can add lag and reduce trade frequency.",
+      "ATR stops can widen after volatility spikes."
+    ],
+    "confidence": 0.77
+  },
+  {
+    "script_id": "USER22bb49f1596d4b059a6bd8687811c6e7",
+    "summary": "Breakout strategy that trades Donchian/range breaks in the direction of trend filters with liquidity confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "trend_donchian_breakout",
+    "bias_logic": "Trend bias comes from directional filters using ema, sma.",
+    "entry_trigger": "Entry triggers on a break of Donchian or recent range extremes, usually after filter alignment.",
+    "confirmation_filters": [
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "long_only",
+    "key_indicators": [
+      "donchian",
+      "atr",
+      "rsi",
+      "ema",
+      "sma",
+      "vwma",
+      "wma",
+      "hma"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "ATR stops can widen after volatility spikes."
+    ],
+    "confidence": 0.77
+  },
+  {
+    "script_id": "USER289bbf0b156c4342843cc24f7b0267be",
+    "summary": "Breakout strategy that trades Donchian/range breaks in the direction of trend filters with liquidity, momentum confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "trend_donchian_breakout",
+    "bias_logic": "Trend bias comes from directional filters using ema, sma.",
+    "entry_trigger": "Entry triggers on a break of Donchian or recent range extremes, usually after filter alignment.",
+    "confirmation_filters": [
+      "liquidity sweep condition",
+      "momentum confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "donchian",
+      "atr",
+      "rsi",
+      "ema",
+      "sma",
+      "vwma",
+      "wma",
+      "hma"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "ATR stops can widen after volatility spikes."
+    ],
+    "confidence": 0.77
+  },
+  {
+    "script_id": "USER3195a6cc97d7427f826f79d2694fd8d7",
+    "summary": "Breakout strategy that trades Donchian/range breaks in the direction of trend filters with liquidity confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "trend_donchian_breakout",
+    "bias_logic": "Trend bias comes from directional filters using ema, sma.",
+    "entry_trigger": "Entry triggers on a break of Donchian or recent range extremes, usually after filter alignment.",
+    "confirmation_filters": [
+      "liquidity sweep condition"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "donchian",
+      "atr",
+      "rsi",
+      "ema",
+      "sma",
+      "vwma",
+      "wma",
+      "hma"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "ATR stops can widen after volatility spikes."
+    ],
+    "confidence": 0.77
+  },
+  {
+    "script_id": "USER38705a97413848d89a9b16950453e379",
+    "summary": "Breakout strategy that trades Donchian/range breaks in the direction of trend filters with volume, liquidity confirmation.",
+    "market_regime": "breakout",
+    "strategy_archetype": "trend_donchian_breakout",
+    "bias_logic": "Trend bias comes from directional filters using ema, sma, macd.",
+    "entry_trigger": "Entry triggers on a break of Donchian or recent range extremes, usually after filter alignment.",
+    "confirmation_filters": [
+      "volume confirmation",
+      "liquidity sweep condition",
+      "momentum confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is set at an ATR multiple from entry.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No meaningful trailing logic is evident.",
+    "position_management": "Stop loss is set at an ATR multiple from entry. Take profit is set as a fixed reward multiple of initial risk.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "required",
+    "long_short_mode": "unknown",
+    "key_indicators": [
+      "donchian",
+      "atr",
+      "macd",
+      "rsi",
+      "ema",
+      "sma",
+      "vwma",
+      "wma"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Can suffer in choppy false-breakout conditions.",
+      "ATR stops can widen after volatility spikes.",
+      "Volume filters may reject valid moves in thin or synthetic markets."
+    ],
+    "confidence": 0.77
+  }
+]

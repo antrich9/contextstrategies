@@ -1,0 +1,169 @@
+[
+  {
+    "script_id": "USER2dc1b2cae625474d8c6ac4986f4b2e03",
+    "summary": "Strategy trades rule-based entries with systematic risk and target rules.",
+    "market_regime": "unknown",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "with local trend filters",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "momentum confirmation"
+    ],
+    "stop_loss_logic": "Stop placement is not fully clear from the visible code.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "sma",
+      "rsi"
+    ],
+    "risk_model": [
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Visible code is truncated, so some trading rules may be missing."
+    ],
+    "confidence": 0.76
+  },
+  {
+    "script_id": "USER49ec46403a0f4879bfe4e709661ab12b",
+    "summary": "Strategy trades rule-based entries with systematic risk and target rules.",
+    "market_regime": "unknown",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "Directional bias is not fully explicit in the visible code.",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "nan"
+    ],
+    "stop_loss_logic": "Stop placement is not fully clear from the visible code.",
+    "take_profit_logic": "Take profit logic is not fully clear from the visible code.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "sma",
+      "rsi"
+    ],
+    "risk_model": [
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Visible code is truncated, so some trading rules may be missing."
+    ],
+    "confidence": 0.68
+  },
+  {
+    "script_id": "USER6ad19a91d31f4ab5b9b37e6ee55cd77a",
+    "summary": "Strategy trades rule-based entries with systematic risk and target rules.",
+    "market_regime": "trend",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "Higher timeframe levels or structure set directional bias",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "higher timeframe confirmation"
+    ],
+    "stop_loss_logic": "Stop loss is placed using an ATR multiple from entry or the setup zone.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "mtf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "atr",
+      "rsi"
+    ],
+    "risk_model": [
+      "atr_stop",
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "ATR-based stops can expand during volatility spikes.",
+      "Multi-timeframe dependencies can introduce timing mismatch or repaint risk if not handled carefully."
+    ],
+    "confidence": 0.8
+  },
+  {
+    "script_id": "USER3c2b2ed8639c49099ab5ba0da263557d",
+    "summary": "Strategy trades order-block alignment, session windows with systematic risk and target rules.",
+    "market_regime": "unknown",
+    "strategy_archetype": "session_fvg_retracement",
+    "bias_logic": "Directional bias is not fully explicit in the visible code.",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "session timing filter",
+      "order block alignment"
+    ],
+    "stop_loss_logic": "Stop placement is not fully clear from the visible code.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "session_driven",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "rsi",
+      "orderblock",
+      "session window"
+    ],
+    "risk_model": [
+      "fixed_r"
+    ],
+    "suitable_markets": [
+      "london_session_fx"
+    ],
+    "weaknesses": [
+      "Performance is sensitive to session timing and timezone handling."
+    ],
+    "confidence": 0.76
+  },
+  {
+    "script_id": "USERced76e97d14048c385db144757e3af77",
+    "summary": "Strategy trades rule-based entries with systematic risk and target rules.",
+    "market_regime": "unknown",
+    "strategy_archetype": "rule_based_discretionary",
+    "bias_logic": "Higher timeframe levels or structure set directional bias",
+    "entry_trigger": "Entry trigger is ambiguous from the visible code.",
+    "confirmation_filters": [
+      "higher timeframe confirmation"
+    ],
+    "stop_loss_logic": "Stop placement is not fully clear from the visible code.",
+    "take_profit_logic": "Take profit is set as a fixed reward multiple of initial risk.",
+    "trailing_logic": "No clear trailing logic is visible.",
+    "position_management": "Positions use predefined stops and profit targets, with optional trailing or milestone-based stop adjustment after entry.",
+    "timeframe_usage": "single_tf",
+    "volume_usage": "none",
+    "long_short_mode": "both",
+    "key_indicators": [
+      "sma",
+      "rsi",
+      "previous day high/low",
+      "pivot structure"
+    ],
+    "risk_model": [
+      "fixed_r",
+      "structure_stop"
+    ],
+    "suitable_markets": [
+      "unknown"
+    ],
+    "weaknesses": [
+      "Visible code is truncated, so some trading rules may be missing."
+    ],
+    "confidence": 0.76
+  }
+]
