@@ -1,11 +1,9 @@
 #!/usr/bin/env python3
-"""Analyze Pine Script files and build a code-aware strategy logic catalog."""
+"""Analyze Pine Script files and build a refined code-aware strategy logic catalog."""
 
 from __future__ import annotations
 
-import json
 import re
-from collections import Counter
 from pathlib import Path
 from typing import Any
 
@@ -26,57 +24,51 @@ FEATURE_PATTERNS: dict[str, list[str]] = {
     "uses_adx": [r"ta\.adx\s*\(", r"ta\.dmi\s*\("],
     "uses_atr": [r"ta\.atr\s*\(", r"\batr\b"],
     "uses_supertrend": [r"supertrend", r"ta\.supertrend\s*\("],
-    "uses_donchian": [r"donchian", r"ta\.highest\s*\(", r"ta\.lowest\s*\("],
+    "uses_donchian": [r"donchian", r"ta\.highest\s*\(", r"ta\.lowest\s*\("] ,
     "uses_bbands": [r"ta\.bb\s*\(", r"bollinger", r"bbands?"],
     "uses_stochastic": [r"ta\.stoch\s*\("],
-    "uses_volume": [r"\bvolume\b", r"obv", r"volum", r"money\s*flow"],
+    "uses_volume": [r"\bvolume\b", r"obv", r"money\s*flow", r"volum"],
     "uses_mtf": [r"request\.security\s*\(", r"security\s*\("],
     "uses_session_filter": [r"input\.session\s*\(", r"\bsession\s*\.", r"\b(?:london|asia|asian|new york|killzone|ny)\b", r"not\s+na\s*\(\s*time\s*\("],
     "uses_fvg": [r"fair\s+value\s+gap", r"\bfvg\b", r"\bcfvg\b", r"\bifvg\b", r"\bbfvg\b"],
-    "uses_orderblock": [r"order\s*block", r"\bob\b"],
-    "uses_market_structure": [r"\bchoch\b", r"\bbos\b", r"market\s*structure", r"swing\s*high", r"swing\s*low", r"pivot\s*high", r"pivot\s*low"],
-    "uses_liquidity": [r"liquidity", r"sweep", r"\bpdh\b", r"\bpdl\b", r"pdhl", r"buy\s*side", r"sell\s*side"],
-    "uses_breakout": [r"breakout", r"break\s*of", r"ta\.highest\s*\([^\n]+\)", r"ta\.lowest\s*\([^\n]+\)"],
-    "uses_trailing_stop": [r"trail_offset\s*=", r"trail_points\s*=", r"trailing", r"trail\w*"],
-    "uses_fixed_stop": [r"stop\s*=", r"loss\s*=", r"sl\b", r"stoploss"],
-    "uses_fixed_target": [r"limit\s*=", r"profit\s*=", r"tp\b", r"take\s*profit"],
-    "uses_r_multiple": [r"\b\d+(?:\.\d+)?\s*R\b", r"risk[:=_ ]", r"reward[:=_ ]"],
+    "uses_orderblock": [r"order\s*block", r"\borderblock\b", r"\bob\b"],
+    "uses_market_structure": [r"\bchoch\b", r"\bbos\b", r"market\s*structure", r"\bmss\b", r"\bmsb\b", r"swing\s*high", r"swing\s*low", r"pivot\s*high", r"pivot\s*low"],
+    "uses_liquidity": [r"liquidity", r"sweep", r"\bpdh\b", r"\bpdl\b", r"pdhl", r"buy\s*side", r"sell\s*side", r"bsl", r"ssl"],
+    "uses_breakout": [r"breakout", r"break\s*of", r"channel\s*break", r"range\s*break", r"ta\.highest\s*\([^)]+\)", r"ta\.lowest\s*\([^)]+\)"] ,
+    "uses_trailing_stop": [r"trail_offset\s*=", r"trail_points\s*=", r"trailing", r"break\s*even", r"breakeven", r"move\s*to\s*be", r"trail\w*"],
+    "uses_fixed_stop": [r"stop\s*=", r"loss\s*=", r"stoploss", r"stop_loss", r"\bsl\b"],
+    "uses_fixed_target": [r"limit\s*=", r"profit\s*=", r"take\s*profit", r"takeprofit", r"\btp\b"],
+    "uses_r_multiple": [r"\b\d+(?:\.\d+)?\s*R\b", r"risk[:=_ ]", r"reward[:=_ ]", r"rr\b", r"riskReward"],
+    "uses_long_entries": [r"strategy\.long", r"longcondition", r"long_condition", r"enterlong", r"longentry", r'"long"', r"'long'"],
+    "uses_short_entries": [r"strategy\.short", r"shortcondition", r"short_condition", r"entershort", r"shortentry", r'"short"', r"'short'"],
+    "uses_strategy_exit": [r"strategy\.exit\s*\("],
+    "uses_strategy_close": [r"strategy\.close\s*\("],
 }
 
-ENTRY_MODEL_RULES = [
-    ("fvg_retracement", ["uses_fvg"]),
-    ("breakout", ["uses_breakout"]),
-    ("market_structure", ["uses_market_structure"]),
-    ("ema_trend", ["uses_ema", "uses_atr"]),
-    ("supertrend_trend", ["uses_supertrend"]),
-    ("donchian_breakout", ["uses_donchian"]),
+INDICATOR_ORDER = [
+    ("ema", "uses_ema"),
+    ("sma", "uses_sma"),
+    ("wma", "uses_wma"),
+    ("vwap_vwma", "uses_vwma"),
+    ("rsi", "uses_rsi"),
+    ("macd", "uses_macd"),
+    ("adx_dmi", "uses_adx"),
+    ("atr", "uses_atr"),
+    ("supertrend", "uses_supertrend"),
+    ("donchian", "uses_donchian"),
+    ("bollinger", "uses_bbands"),
+    ("stochastic", "uses_stochastic"),
+    ("volume", "uses_volume"),
 ]
 
-STOP_TYPE_RULES = [
-    ("atr_stop", [r"atr\s*\*", r"ta\.atr\s*\(", r"atr\s*mult", r"atr_multiplier"]),
-    ("swing_stop", [r"swing\s*low", r"swing\s*high", r"pivot\s*low", r"pivot\s*high", r"lowest\s*\(", r"highest\s*\("] ),
-    ("percent_stop", [r"percent", r"\b%\b"]),
-    ("fixed_price_stop", [r"stop\s*=", r"loss\s*="]),
-]
-
-STOP_POSITION_RULES = [
-    ("below_structure", [r"swing\s*low", r"pivot\s*low", r"low\s*-", r"below\s+low"]),
-    ("above_structure", [r"swing\s*high", r"pivot\s*high", r"high\s*\+", r"above\s+high"]),
-    ("atr_offset", [r"atr\s*\*", r"ta\.atr\s*\("]),
-    ("entry_percent_offset", [r"entry.*%", r"percent", r"\b%\b"]),
-]
-
-TAKE_PROFIT_RULES = [
-    ("r_multiple_target", [r"\b\d+(?:\.\d+)?\s*R\b", r"risk[:=_ ]", r"reward[:=_ ]"]),
-    ("fixed_limit_target", [r"limit\s*=", r"profit\s*="]),
-    ("atr_target", [r"atr\s*\*", r"ta\.atr\s*\("]),
-    ("structure_target", [r"previous\s*high", r"previous\s*low", r"pdh", r"pdl", r"swing\s*high", r"swing\s*low"]),
-]
-
-TRAILING_TYPE_RULES = [
-    ("atr_trailing", [r"trail_offset\s*=.*atr", r"atr.*trail", r"trailing.*atr"]),
-    ("r_trailing", [r"trail.*\bR\b", r"break\s*even", r"breakeven", r"move\s*to\s*be"]),
-    ("price_trailing", [r"trail_offset\s*=", r"trail_points\s*="]),
+CONTEXT_ORDER = [
+    ("mtf", "uses_mtf"),
+    ("session_filter", "uses_session_filter"),
+    ("fvg", "uses_fvg"),
+    ("orderblock", "uses_orderblock"),
+    ("market_structure", "uses_market_structure"),
+    ("liquidity", "uses_liquidity"),
+    ("breakout", "uses_breakout"),
 ]
 
 
@@ -110,10 +102,9 @@ def detect_core_type(text: str) -> str:
     return "unknown"
 
 
-def detect_trade_direction(text: str) -> str:
-    lowered = text.lower()
-    has_long = any(token in lowered for token in ["strategy.long", "longcondition", "long_condition", '"long"', "'long'"])
-    has_short = any(token in lowered for token in ["strategy.short", "shortcondition", "short_condition", '"short"', "'short'"])
+def detect_trade_direction(flags: dict[str, bool]) -> str:
+    has_long = flags.get("uses_long_entries", False)
+    has_short = flags.get("uses_short_entries", False)
     if has_long and has_short:
         return "long_short"
     if has_long:
@@ -123,118 +114,259 @@ def detect_trade_direction(text: str) -> str:
     return "unknown"
 
 
-def pick_rule_label(text: str, rules: list[tuple[str, list[str]]], default: str = "unknown") -> str:
+def pick_first_matching_label(text: str, rules: list[tuple[str, list[str]]], default: str = "unknown") -> str:
     for label, patterns in rules:
         if has_pattern(text, patterns):
             return label
     return default
 
 
-def pick_entry_model(flags: dict[str, bool]) -> str:
-    for label, required_flags in ENTRY_MODEL_RULES:
-        if all(flags.get(flag, False) for flag in required_flags):
-            return label
+def labels_from_flags(flags: dict[str, bool], ordered_flags: list[tuple[str, str]]) -> list[str]:
+    return [label for label, flag in ordered_flags if flags.get(flag, False)]
+
+
+def join_labels(labels: list[str]) -> str:
+    return ",".join(labels)
+
+
+def infer_bias_model(flags: dict[str, bool], indicators: set[str], contexts: set[str]) -> str:
+    if "mtf" in contexts:
+        return "htf_bias"
+    if "market_structure" in contexts:
+        return "structure_bias"
+    if {"ema", "supertrend", "donchian"} & indicators:
+        return "trend_filter"
+    if "session_filter" in contexts:
+        return "session_bias"
+    return "none"
+
+
+def infer_entry_trigger(flags: dict[str, bool], indicators: set[str], contexts: set[str]) -> str:
+    if "fvg" in contexts:
+        return "fvg_tap"
+    if "breakout" in contexts and "donchian" in indicators:
+        return "donchian_break"
+    if "breakout" in contexts:
+        return "range_break"
+    if "market_structure" in contexts and "liquidity" in contexts:
+        return "liquidity_structure_reversal"
+    if "market_structure" in contexts:
+        return "structure_shift"
+    if "ema" in indicators or "supertrend" in indicators:
+        return "trend_pullback_or_cross"
     return "other"
 
 
-def build_indicator_set(flags: dict[str, bool]) -> str:
-    ordered = [
-        ("ema", "uses_ema"),
-        ("sma", "uses_sma"),
-        ("wma", "uses_wma"),
-        ("vwap_vwma", "uses_vwma"),
-        ("rsi", "uses_rsi"),
-        ("macd", "uses_macd"),
-        ("adx_dmi", "uses_adx"),
-        ("atr", "uses_atr"),
-        ("supertrend", "uses_supertrend"),
-        ("donchian", "uses_donchian"),
-        ("bollinger", "uses_bbands"),
-        ("stochastic", "uses_stochastic"),
-        ("volume", "uses_volume"),
-    ]
-    return ",".join(label for label, flag in ordered if flags.get(flag))
-
-
-def build_context_tags(flags: dict[str, bool]) -> str:
-    ordered = [
-        ("mtf", "uses_mtf"),
-        ("session_filter", "uses_session_filter"),
-        ("fvg", "uses_fvg"),
-        ("orderblock", "uses_orderblock"),
-        ("market_structure", "uses_market_structure"),
-        ("liquidity", "uses_liquidity"),
-        ("breakout", "uses_breakout"),
-    ]
-    return ",".join(label for label, flag in ordered if flags.get(flag))
-
-
-def summarize_setup(entry_model: str, stop_type: str, take_profit_type: str, trailing_type: str, indicator_set: str, context_tags: str) -> str:
-    parts = [entry_model]
-    if indicator_set:
-        parts.append(f"indicators:{indicator_set}")
-    if context_tags:
-        parts.append(f"context:{context_tags}")
-    if stop_type != "unknown":
-        parts.append(f"stop:{stop_type}")
-    if take_profit_type != "unknown":
-        parts.append(f"tp:{take_profit_type}")
-    if trailing_type != "none":
-        parts.append(f"trail:{trailing_type}")
-    return " | ".join(parts)
-
-
-def build_logic_family(entry_model: str, indicator_set: str, context_tags: str, stop_type: str, trailing_type: str) -> str:
-    indicators = set(filter(None, indicator_set.split(',')))
-    context = set(filter(None, context_tags.split(',')))
-    if "fvg" in context and "mtf" in context:
-        return "fvg_mtf"
-    if "fvg" in context and "liquidity" in context:
-        return "fvg_liquidity"
-    if entry_model == "market_structure":
-        return "market_structure"
-    if entry_model in {"ema_trend", "supertrend_trend"} and stop_type == "atr_stop":
-        return "trend_atr"
-    if entry_model == "donchian_breakout":
-        return "donchian_breakout"
-    if entry_model == "breakout":
-        return "breakout"
-    if trailing_type != "none":
-        return "trailing_system"
+def infer_confirmation_filters(flags: dict[str, bool], indicators: set[str], contexts: set[str]) -> list[str]:
+    filters: list[str] = []
     if "volume" in indicators:
+        filters.append("volume_confirm")
+    if "session_filter" in contexts:
+        filters.append("session_filter")
+    if "mtf" in contexts:
+        filters.append("htf_confirm")
+    if "liquidity" in contexts:
+        filters.append("liquidity_sweep")
+    if "orderblock" in contexts:
+        filters.append("orderblock_confirm")
+    if "market_structure" in contexts:
+        filters.append("structure_confirm")
+    if "rsi" in indicators or "macd" in indicators or "adx_dmi" in indicators:
+        filters.append("momentum_confirm")
+    return filters
+
+
+def infer_stop_basis(text: str, flags: dict[str, bool], contexts: set[str]) -> str:
+    rules = [
+        ("atr_multiple", [r"atr\s*\*", r"ta\.atr\s*\(", r"atr_multiplier", r"atr\s*mult"]),
+        ("structure_swing", [r"swing\s*low", r"swing\s*high", r"pivot\s*low", r"pivot\s*high", r"lowest\s*\(", r"highest\s*\("]),
+        ("liquidity_level", [r"\bpdh\b", r"\bpdl\b", r"pdhl", r"liquidity", r"sweep"]),
+        ("percent_offset", [r"percent", r"\b%\b"]),
+        ("fixed_price", [r"stop\s*=", r"loss\s*=", r"stoploss", r"stop_loss"]),
+    ]
+    return pick_first_matching_label(text, rules)
+
+
+def infer_stop_execution_type(text: str, flags: dict[str, bool]) -> str:
+    if flags.get("uses_strategy_exit") and has_pattern(text, [r"stop\s*="]):
+        return "strategy_exit_stop"
+    if flags.get("uses_strategy_close"):
+        return "conditional_close"
+    if flags.get("uses_fixed_stop"):
+        return "explicit_stop_order"
+    return "unknown"
+
+
+def infer_stop_position(text: str) -> str:
+    rules = [
+        ("below_structure", [r"swing\s*low", r"pivot\s*low", r"below\s+low", r"low\s*-", r"low\s*\s*-"] ),
+        ("above_structure", [r"swing\s*high", r"pivot\s*high", r"above\s+high", r"high\s*\+"] ),
+        ("atr_offset", [r"atr\s*\*", r"ta\.atr\s*\("]),
+        ("percent_offset", [r"percent", r"\b%\b"]),
+    ]
+    return pick_first_matching_label(text, rules)
+
+
+def infer_tp_basis(text: str, flags: dict[str, bool], contexts: set[str]) -> str:
+    rules = [
+        ("r_multiple", [r"\b\d+(?:\.\d+)?\s*R\b", r"risk[:=_ ]", r"reward[:=_ ]", r"rr\b", r"riskReward"]),
+        ("fixed_limit", [r"limit\s*=", r"profit\s*=", r"take\s*profit", r"takeprofit", r"\btp\b"]),
+        ("atr_projection", [r"atr\s*\*", r"ta\.atr\s*\("]),
+        ("structure_target", [r"previous\s*high", r"previous\s*low", r"swing\s*high", r"swing\s*low", r"\bpdh\b", r"\bpdl\b"]),
+    ]
+    return pick_first_matching_label(text, rules)
+
+
+def infer_tp_execution_type(text: str, flags: dict[str, bool]) -> str:
+    if flags.get("uses_strategy_exit") and has_pattern(text, [r"limit\s*="]):
+        return "strategy_exit_limit"
+    if flags.get("uses_strategy_close"):
+        return "conditional_close"
+    if flags.get("uses_fixed_target"):
+        return "explicit_target_order"
+    return "unknown"
+
+
+def infer_trailing_activation(text: str, flags: dict[str, bool]) -> str:
+    if not flags.get("uses_trailing_stop"):
+        return "none"
+    if has_pattern(text, [r"break\s*even", r"breakeven", r"move\s*to\s*be"]):
+        return "after_partial_or_be"
+    if has_pattern(text, [r"\b\d+(?:\.\d+)?\s*R\b", r"risk[:=_ ]", r"reward[:=_ ]"]):
+        return "after_r_threshold"
+    return "immediate_or_unspecified"
+
+
+def infer_trailing_basis(text: str, flags: dict[str, bool]) -> str:
+    if not flags.get("uses_trailing_stop"):
+        return "none"
+    rules = [
+        ("atr", [r"trail_offset\s*=.*atr", r"atr.*trail", r"trailing.*atr"]),
+        ("r_multiple", [r"trail.*\bR\b", r"break\s*even", r"breakeven", r"move\s*to\s*be"]),
+        ("price_points", [r"trail_offset\s*=", r"trail_points\s*="]),
+        ("structure", [r"swing\s*low", r"swing\s*high", r"pivot\s*low", r"pivot\s*high"]),
+    ]
+    return pick_first_matching_label(text, rules)
+
+
+def infer_position_management(flags: dict[str, bool], tp_basis: str, trailing_basis: str) -> str:
+    parts: list[str] = []
+    if tp_basis != "unknown":
+        parts.append("tp_defined")
+    if trailing_basis != "none":
+        parts.append("trailing")
+    if flags.get("uses_strategy_close"):
+        parts.append("conditional_close")
+    if not parts:
+        return "basic"
+    return ",".join(parts)
+
+
+def infer_timeframe_dependency(contexts: set[str]) -> str:
+    if "mtf" in contexts:
+        return "mtf_required"
+    return "single_tf"
+
+
+def infer_session_dependency(contexts: set[str]) -> str:
+    if "session_filter" in contexts:
+        return "session_bound"
+    return "session_agnostic"
+
+
+def infer_volume_dependency(indicators: set[str]) -> str:
+    if "volume" in indicators:
+        return "volume_required"
+    return "volume_agnostic"
+
+
+def infer_logic_family(bias_model: str, entry_trigger: str, confirmation_filters: set[str], stop_basis: str, tp_basis: str, trailing_basis: str, indicators: set[str], contexts: set[str]) -> str:
+    if entry_trigger == "fvg_tap" and "htf_confirm" in confirmation_filters:
+        return "fvg_mtf"
+    if entry_trigger == "fvg_tap" and "liquidity_sweep" in confirmation_filters:
+        return "fvg_liquidity"
+    if entry_trigger in {"donchian_break", "range_break"}:
+        return "breakout"
+    if entry_trigger == "structure_shift":
+        return "market_structure"
+    if bias_model == "trend_filter" and stop_basis == "atr_multiple":
+        return "trend_atr"
+    if "volume_confirm" in confirmation_filters:
         return "volume_hybrid"
+    if trailing_basis != "none":
+        return "trailing_system"
+    if "donchian" in indicators:
+        return "donchian_breakout"
     return "other"
+
+
+def summarize_setup(entry_trigger: str, confirmation_filters: list[str], stop_basis: str, tp_basis: str, trailing_basis: str, indicators: list[str], contexts: list[str]) -> str:
+    parts = [entry_trigger]
+    if indicators:
+        parts.append(f"indicators:{','.join(indicators)}")
+    if contexts:
+        parts.append(f"context:{','.join(contexts)}")
+    if confirmation_filters:
+        parts.append(f"filters:{','.join(confirmation_filters)}")
+    if stop_basis != "unknown":
+        parts.append(f"stop:{stop_basis}")
+    if tp_basis != "unknown":
+        parts.append(f"tp:{tp_basis}")
+    if trailing_basis != "none":
+        parts.append(f"trail:{trailing_basis}")
+    return " | ".join(parts)
 
 
 def analyze_script(script_path: Path) -> dict[str, Any]:
     text = read_text(script_path)
     flags = extract_feature_flags(text)
-    script_id = normalize_script_id(script_path.stem)
-    stop_type = pick_rule_label(text, STOP_TYPE_RULES)
-    stop_position = pick_rule_label(text, STOP_POSITION_RULES)
-    take_profit_type = pick_rule_label(text, TAKE_PROFIT_RULES)
-    trailing_type = pick_rule_label(text, TRAILING_TYPE_RULES, default="none") if flags.get("uses_trailing_stop") else "none"
-    indicator_set = build_indicator_set(flags)
-    context_tags = build_context_tags(flags)
-    entry_model = pick_entry_model(flags)
-    logic_family = build_logic_family(entry_model, indicator_set, context_tags, stop_type, trailing_type)
+    indicators = labels_from_flags(flags, INDICATOR_ORDER)
+    contexts = labels_from_flags(flags, CONTEXT_ORDER)
+    indicator_set = set(indicators)
+    context_set = set(contexts)
+    confirmation_filters = infer_confirmation_filters(flags, indicator_set, context_set)
+    stop_basis = infer_stop_basis(text, flags, context_set)
+    tp_basis = infer_tp_basis(text, flags, context_set)
+    trailing_basis = infer_trailing_basis(text, flags)
+
+    bias_model = infer_bias_model(flags, indicator_set, context_set)
+    entry_trigger = infer_entry_trigger(flags, indicator_set, context_set)
+    logic_family = infer_logic_family(
+        bias_model,
+        entry_trigger,
+        set(confirmation_filters),
+        stop_basis,
+        tp_basis,
+        trailing_basis,
+        indicator_set,
+        context_set,
+    )
 
     return {
-        "script_id": script_id,
+        "script_id": normalize_script_id(script_path.stem),
         "logic_core_type": detect_core_type(text),
-        "trade_direction": detect_trade_direction(text),
-        "entry_model": entry_model,
+        "trade_direction": detect_trade_direction(flags),
         "logic_family": logic_family,
-        "indicator_set": indicator_set,
-        "context_tags": context_tags,
+        "bias_model": bias_model,
+        "entry_trigger": entry_trigger,
+        "confirmation_filters": join_labels(confirmation_filters),
+        "indicator_set": join_labels(indicators),
+        "context_tags": join_labels(contexts),
+        "stop_basis": stop_basis,
+        "stop_execution_type": infer_stop_execution_type(text, flags),
+        "stop_position": infer_stop_position(text),
+        "take_profit_basis": tp_basis,
+        "tp_execution_type": infer_tp_execution_type(text, flags),
+        "trailing_activation": infer_trailing_activation(text, flags),
+        "trailing_basis": trailing_basis,
+        "position_management": infer_position_management(flags, tp_basis, trailing_basis),
+        "timeframe_dependency": infer_timeframe_dependency(context_set),
+        "session_dependency": infer_session_dependency(context_set),
+        "volume_dependency": infer_volume_dependency(indicator_set),
         "uses_mtf": flags["uses_mtf"],
         "uses_session_filter": flags["uses_session_filter"],
         "uses_volume": flags["uses_volume"],
-        "stop_type": stop_type,
-        "stop_position": stop_position,
-        "take_profit_type": take_profit_type,
-        "trailing_type": trailing_type,
-        "risk_features": ",".join(
+        "risk_features": join_labels([
             label
             for label, enabled in [
                 ("fixed_stop", flags["uses_fixed_stop"]),
@@ -244,8 +376,8 @@ def analyze_script(script_path: Path) -> dict[str, Any]:
                 ("atr", flags["uses_atr"]),
             ]
             if enabled
-        ),
-        "setup_summary": summarize_setup(entry_model, stop_type, take_profit_type, trailing_type, indicator_set, context_tags),
+        ]),
+        "setup_summary": summarize_setup(entry_trigger, confirmation_filters, stop_basis, tp_basis, trailing_basis, indicators, contexts),
     }
 
 
@@ -258,13 +390,11 @@ def load_base_catalog(path: Path) -> pd.DataFrame:
 
 
 def build_logic_catalog() -> pd.DataFrame:
-    rows = []
-    for script_path in sorted(PINE_DIR.glob("USER_*.pine")):
-        rows.append(analyze_script(script_path))
+    rows = [analyze_script(script_path) for script_path in sorted(PINE_DIR.glob("USER_*.pine"))]
     logic_df = pd.DataFrame(rows)
     base_df = load_base_catalog(CATALOG_PATH)
     merged = logic_df.merge(base_df, on="script_id", how="left")
-    merged = merged.sort_values(by=["logic_family", "entry_model", "csv_name", "script_id"], na_position="last").reset_index(drop=True)
+    merged = merged.sort_values(by=["logic_family", "entry_trigger", "csv_name", "script_id"], na_position="last").reset_index(drop=True)
     return merged
 
 
@@ -273,11 +403,14 @@ def print_summary(df: pd.DataFrame) -> None:
     print("logic family counts:")
     for label, count in df["logic_family"].fillna("unknown").value_counts().head(12).items():
         print(f"  {label}: {count}")
-    print("stop type counts:")
-    for label, count in df["stop_type"].fillna("unknown").value_counts().head(10).items():
+    print("entry trigger counts:")
+    for label, count in df["entry_trigger"].fillna("unknown").value_counts().head(12).items():
         print(f"  {label}: {count}")
-    print("take profit type counts:")
-    for label, count in df["take_profit_type"].fillna("unknown").value_counts().head(10).items():
+    print("stop basis counts:")
+    for label, count in df["stop_basis"].fillna("unknown").value_counts().head(12).items():
+        print(f"  {label}: {count}")
+    print("take profit basis counts:")
+    for label, count in df["take_profit_basis"].fillna("unknown").value_counts().head(12).items():
         print(f"  {label}: {count}")
 
 
@@ -297,13 +430,22 @@ if __name__ == "__main__":
         "logic_core_type",
         "logic_family",
         "trade_direction",
-        "entry_model",
+        "bias_model",
+        "entry_trigger",
+        "confirmation_filters",
         "indicator_set",
         "context_tags",
-        "stop_type",
+        "stop_basis",
+        "stop_execution_type",
         "stop_position",
-        "take_profit_type",
-        "trailing_type",
+        "take_profit_basis",
+        "tp_execution_type",
+        "trailing_activation",
+        "trailing_basis",
+        "position_management",
+        "timeframe_dependency",
+        "session_dependency",
+        "volume_dependency",
         "risk_features",
         "setup_summary",
         "uses_mtf",
